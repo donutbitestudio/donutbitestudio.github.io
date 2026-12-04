@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Water Cat Dog</title>
+    <link
+      rel="icon"
+      href="data:image/png;base64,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"
+    />
+    <meta
+      name="description"
+      content="Water Cat Dog — a 3D dogs vs cats water gun battle with 7 water guns, 3 modes and 7 maps against smart AI bots. Offline, no account, for ages 13+, on Android and iOS."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-body-tertiary">
+    <header class="navbar bg-body border-bottom border-secondary-subtle">
+      <div
+        class="container d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-2 gap-md-4 py-3"
+      >
+        <a class="navbar-brand fw-semibold text-dark me-0 fs-5" href="../"
+          >vominhthongss · Water Cat Dog</a
+        >
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <a
+            class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold"
+            href="../"
+            data-site-link="home"
+            data-site-href="../"
+            >Home</a
+          >
+          <a
+            class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold"
+            href="../tools/"
+            data-site-link="tools"
+            data-site-href="../tools/"
+            >Tools</a
+          >
+          <label class="visually-hidden" for="site-language">Language</label>
+          <select
+            id="site-language"
+            class="form-select form-select-sm w-auto rounded-0"
+            aria-label="Language"
+          >
+            <option value="en">English</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="zh_CN">简体中文</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="th">ไทย</option>
+          </select>
+        </div>
+      </div>
+      <nav class="d-none" data-legacy-langs aria-label="Language">
+        <button data-lang="en">English</button>
+        <button data-lang="vi">Tiếng Việt</button>
+        <button data-lang="ja">日本語</button>
+        <button data-lang="ko">한국어</button>
+        <button data-lang="zh_CN">简体中文</button>
+        <button data-lang="zh_TW">繁體中文</button>
+        <button data-lang="fr">Français</button>
+        <button data-lang="de">Deutsch</button>
+        <button data-lang="th">ไทย</button>
+      </nav>
+    </header>
+    <div class="container py-4 py-md-5">
+      <div class="row g-4 align-items-start">
+        <main class="col-12 col-lg-7">
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5"
+            id="en"
+            lang="en"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">Dogs vs cats water gun battle in 3D</p>
+            <p>Team Dog and Team Cat face off with water guns in Water Cat Dog. Jump into fast offline matches against smart AI bots, splash your rivals and win the backyard water war.</p>
+            <ul>
+              <li>7 water guns: Water Rifle, Silent Water Rifle, Water Sniper, Water Sprayer, Water Shotgun, Big Water Pistol, Silent Water Pistol. Each team has its own color skin.</li>
+              <li>Throwables: Water Balloon, Stun Bubble, Smoke Bubble (hold to throw farther).</li>
+              <li>3 modes: Team Battle; Watering Can (cats place a giant watering can, dogs must shut it off in time); Boss: The Owner (you and your allies take on the broom-wielding owner over 3 rounds: Easy, Hard, Furious).</li>
+              <li>7 maps: Backyard, Water Park, Kitchen, Owner&#x27;s Bedroom, Bathroom, Night Garage, plus Owner&#x27;s House for the boss mode.</li>
+              <li>Smart AI bots in 3 tiers (Recruit, Tactical, Elite) that patrol, flank, take cover and get stunned by bubbles.</li>
+              <li>Multi-touch mobile controls made for phones and tablets.</li>
+              <li>Available in nine languages: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
+            </ul>
+            <p>Play offline anytime. No account, no login. Recommended for ages 13+.</p>
+            <h2 class="h5 fw-semibold mt-4">Download</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Get it on Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Download on the App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>Coming soon.</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-en">
+<h2 class="h5 fw-semibold" id="support-en">Support</h2>
+<p>Need help with Water Cat Dog? Contact us and we will be happy to help.</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">Contact</h3>
+<p>Email: <a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>. Please include your device model, operating system version and a short description of the problem. We usually reply within a few business days.</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=en">Privacy Policy</a> · <a class="link-dark" href="#support-en">Support</a> · ©
+              vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="vi"
+            lang="vi"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">Chó đại chiến mèo bằng súng nước 3D</p>
+            <p>Phe Chó và phe Mèo đại chiến bằng súng nước trong Water Cat Dog. Vào trận offline thật nhanh, đấu với Bot AI, bắn ướt đối thủ và giành chiến thắng trong cuộc chiến súng nước sân sau.</p>
+            <ul>
+              <li>7 khẩu súng nước: Súng Xịt, Súng Xịt Êm, Súng Nước Tỉa, Súng Nước Liên Thanh, Súng Vòi Sen, Súng Nước Nhỏ, Súng Nước Lục Êm. Mỗi phe có bộ màu súng riêng.</li>
+              <li>Đồ ném: Bong Bóng Nước, Bong Bóng Choáng, Bong Bóng Khói (giữ để ném xa hơn).</li>
+              <li>3 chế độ: Đấu Đội; Bình Tưới (phe mèo đặt bình tưới khổng lồ, phe chó phải khóa lại kịp giờ); Bắn Chủ (bạn cùng đồng đội đấu với Chủ cầm chổi qua 3 lượt: Dễ, Khó, Nổi Điên).</li>
+              <li>7 bản đồ: Sân Sau Nhà, Công Viên Nước, Nhà Bếp, Phòng Chủ, Phòng Tắm, Gara Ban Đêm, thêm Nhà Chủ cho chế độ Bắn Chủ.</li>
+              <li>Bot AI 3 cấp độ (Tân Binh, Chiến Thuật, Tinh Nhuệ) biết đi tuần, bọc sườn, ẩn nấp và bị choáng khi dính bong bóng.</li>
+              <li>Điều khiển cảm ứng đa điểm, tối ưu cho điện thoại và máy tính bảng.</li>
+              <li>Hỗ trợ chín ngôn ngữ: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
+            </ul>
+            <p>Chơi offline mọi lúc. Không cần tài khoản, không cần đăng nhập. Khuyến nghị cho người chơi từ 13 tuổi trở lên.</p>
+            <h2 class="h5 fw-semibold mt-4">Tải về</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Tải trên Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Tải trên App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>Sắp ra mắt.</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-vi">
+<h2 class="h5 fw-semibold" id="support-vi">Hỗ trợ</h2>
+<p>Cần giúp đỡ khi chơi Water Cat Dog? Hãy liên hệ với chúng tôi.</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">Liên hệ</h3>
+<p>Email: <a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>. Vui lòng ghi kèm dòng máy, phiên bản hệ điều hành và mô tả ngắn về lỗi. Chúng tôi thường phản hồi trong vài ngày làm việc.</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=vi">Chính sách bảo mật</a> · <a class="link-dark" href="#support-vi">Hỗ trợ</a>
+              · © vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="ja"
+            lang="ja"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">イヌ VS ネコの3D水鉄砲バトル</p>
+            <p>Water Cat Dog では、イヌチームとネコチームが水鉄砲で対決します。賢いAIボットとオフラインでサクッと対戦し、ライバルをびしょぬれにして裏庭ウォーターウォーを制しましょう。</p>
+            <ul>
+              <li>水鉄砲7種：水ライフル、静音水ライフル、水スナイパー、水スプレー、水ショットガン、ビッグ水ピストル、静音水ピストル。チームごとに専用カラー。</li>
+              <li>投てき物：水風船、スタン泡、煙幕泡（長押しで遠くへ）。</li>
+              <li>3つのモード：チーム戦／じょうろ（ネコが巨大じょうろを置き、イヌは時間内に止める）／飼い主バトル（仲間と一緒に、ほうきを持った飼い主と3ラウンド対決：やさしい・むずかしい・激怒）。</li>
+              <li>マップ7種：裏庭、ウォーターパーク、キッチン、飼い主の寝室、バスルーム、夜のガレージ、さらに飼い主バトル用の飼い主の家。</li>
+              <li>3段階（新兵・戦術・精鋭）の賢いAIボット。巡回、回り込み、物陰に隠れ、泡でスタンします。</li>
+              <li>スマホ・タブレット向けのマルチタッチ操作。</li>
+              <li>9言語対応：English、Tiếng Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。</li>
+            </ul>
+            <p>いつでもオフラインでプレイ可能。アカウント・ログイン不要。13歳以上推奨。</p>
+            <h2 class="h5 fw-semibold mt-4">ダウンロード</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Google Play で手に入れよう</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >App Store からダウンロード</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>近日公開。</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-ja">
+<h2 class="h5 fw-semibold" id="support-ja">サポート</h2>
+<p>Water Cat Dog でお困りですか？お気軽にお問い合わせください。</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">お問い合わせ</h3>
+<p>メール：<a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>。端末の機種、OSのバージョン、問題の簡単な説明を添えてください。通常、数営業日以内に返信します。</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=ja"
+                >プライバシーポリシー</a
+              > · <a class="link-dark" href="#support-ja">サポート</a>
+              · © vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="ko"
+            lang="ko"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">강아지 VS 고양이 3D 물총 대전</p>
+            <p>Water Cat Dog에서 강아지 팀과 고양이 팀이 물총으로 맞붙습니다. 똑똑한 AI 봇과 빠른 오프라인 대전을 즐기고 상대를 흠뻑 적셔 뒷마당 물총 전쟁에서 승리하세요.</p>
+            <ul>
+              <li>물총 7종: 물 소총, 소음 물 소총, 물 저격총, 물 분무기, 물 산탄총, 대형 물 권총, 소음 물 권총. 팀마다 전용 색상 스킨.</li>
+              <li>투척물: 물풍선, 기절 거품, 연막 거품 (길게 눌러 멀리 던지기).</li>
+              <li>3가지 모드: 팀 대전, 물뿌리개(고양이가 거대한 물뿌리개를 설치하고 강아지는 제한 시간 안에 꺼야 함), 주인 잡기(동료와 함께 빗자루를 든 주인과 3라운드 대결: 쉬움, 어려움, 분노).</li>
+              <li>맵 7종: 뒷마당, 워터파크, 주방, 주인 침실, 욕실, 밤의 차고, 그리고 주인 잡기 모드용 주인의 집.</li>
+              <li>3단계(신병, 전술, 정예) 똑똑한 AI 봇이 순찰하고, 측면을 노리고, 엄폐하며, 거품에 기절합니다.</li>
+              <li>휴대폰과 태블릿에 맞춘 멀티터치 조작.</li>
+              <li>9개 언어 지원: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
+            </ul>
+            <p>언제든 오프라인 플레이. 계정·로그인 불필요. 13세 이상 권장.</p>
+            <h2 class="h5 fw-semibold mt-4">다운로드</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Google Play에서 받기</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >App Store에서 다운로드</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>곧 출시됩니다.</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-ko">
+<h2 class="h5 fw-semibold" id="support-ko">지원</h2>
+<p>Water Cat Dog 이용 중 도움이 필요하신가요? 언제든 문의해 주세요.</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">문의</h3>
+<p>이메일: <a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>. 기기 모델, OS 버전, 문제에 대한 간단한 설명을 함께 보내 주세요. 보통 영업일 기준 며칠 이내에 답변드립니다.</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=ko">개인정보 처리방침</a> · <a class="link-dark" href="#support-ko">지원</a> ·
+              © vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="zh_CN"
+            lang="zh-Hans"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">狗狗 VS 猫咪 3D 水枪大战</p>
+            <p>在 Water Cat Dog 中，狗狗队和猫咪队用水枪一决高下。与聪明的 AI 机器人进行快速离线对战，把对手淋个透，赢下后院水枪大战。</p>
+            <ul>
+              <li>7 把水枪：水步枪、消音水步枪、水狙击枪、喷水枪、水霰弹枪、大水手枪、消音水手枪。每队都有专属配色。</li>
+              <li>投掷物：水球、眩晕泡泡、烟雾泡泡（长按可扔得更远）。</li>
+              <li>3 种模式：团队战；浇水壶（猫咪放置巨型浇水壶，狗狗须在时限内关掉）；打主人（与队友一起对抗拿扫把的主人，共 3 轮：简单、困难、暴怒）。</li>
+              <li>7 张地图：后院、水上乐园、厨房、主人卧室、浴室、夜间车库，以及打主人模式专用的主人的家。</li>
+              <li>3 个等级（新兵、战术、精英）的聪明 AI 机器人，会巡逻、包抄、找掩护，被泡泡击中会眩晕。</li>
+              <li>为手机和平板优化的多点触控操作。</li>
+              <li>支持九种语言：English、Tiếng Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。</li>
+            </ul>
+            <p>随时离线游玩，无需账号，无需登录。建议 13 岁以上玩家。</p>
+            <h2 class="h5 fw-semibold mt-4">下载</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >在 Google Play 下载</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >在 App Store 下载</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>即将推出。</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-zh_CN">
+<h2 class="h5 fw-semibold" id="support-zh_CN">支持</h2>
+<p>使用 Water Cat Dog 遇到问题？请联系我们。</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">联系我们</h3>
+<p>邮箱：<a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>。请附上设备型号、系统版本以及问题的简要描述。我们通常会在几个工作日内回复。</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=zh_CN">隐私政策</a> · <a class="link-dark" href="#support-zh_CN">支持</a> · ©
+              vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="zh_TW"
+            lang="zh-Hant"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">狗狗 VS 貓咪 3D 水槍大戰</p>
+            <p>在 Water Cat Dog 中，狗狗隊和貓咪隊用水槍一決高下。與聰明的 AI 機器人進行快速離線對戰，把對手淋個透，贏下後院水槍大戰。</p>
+            <ul>
+              <li>7 把水槍：水步槍、消音水步槍、水狙擊槍、噴水槍、水霰彈槍、大水手槍、消音水手槍。每隊都有專屬配色。</li>
+              <li>投擲物：水球、暈眩泡泡、煙霧泡泡（長按可丟得更遠）。</li>
+              <li>3 種模式：團隊戰；澆水壺（貓咪放置巨型澆水壺，狗狗須在時限內關掉）；打主人（與隊友一起對抗拿掃把的主人，共 3 輪：簡單、困難、暴怒）。</li>
+              <li>7 張地圖：後院、水上樂園、廚房、主人臥室、浴室、夜間車庫，以及打主人模式專用的主人的家。</li>
+              <li>3 個等級（新兵、戰術、精英）的聰明 AI 機器人，會巡邏、包抄、找掩護，被泡泡擊中會暈眩。</li>
+              <li>為手機和平板最佳化的多點觸控操作。</li>
+              <li>支援九種語言：English、Tiếng Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。</li>
+            </ul>
+            <p>隨時離線遊玩，無需帳號，無需登入。建議 13 歲以上玩家。</p>
+            <h2 class="h5 fw-semibold mt-4">下載</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >在 Google Play 下載</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >在 App Store 下載</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>即將推出。</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-zh_TW">
+<h2 class="h5 fw-semibold" id="support-zh_TW">支援</h2>
+<p>使用 Water Cat Dog 遇到問題？請與我們聯絡。</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">聯絡我們</h3>
+<p>電子郵件：<a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>。請附上裝置型號、系統版本以及問題的簡要說明。我們通常會在幾個工作天內回覆。</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=zh_TW">隱私權政策</a> · <a class="link-dark" href="#support-zh_TW">支援</a> · ©
+              vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="fr"
+            lang="fr"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">Bataille de pistolets à eau en 3D : chiens contre chats</p>
+            <p>Dans Water Cat Dog, l’équipe Chien affronte l’équipe Chat au pistolet à eau. Lancez des parties rapides hors ligne contre des bots IA malins, arrosez vos rivaux et remportez la guerre de l’eau du jardin.</p>
+            <ul>
+              <li>7 pistolets à eau : Fusil à eau, Fusil à eau silencieux, Sniper à eau, Arroseur, Fusil à pompe à eau, Gros pistolet à eau, Pistolet à eau silencieux. Chaque équipe a ses propres couleurs.</li>
+              <li>Objets à lancer : Bombe à eau, Bulle étourdissante, Bulle de fumée (maintenez pour lancer plus loin).</li>
+              <li>3 modes : Combat d’équipe ; Arrosoir (les chats posent un arrosoir géant, les chiens doivent le couper à temps) ; Boss : le maître (avec vos alliés, affrontez le maître armé d’un balai en 3 manches : Facile, Difficile, Furieux).</li>
+              <li>7 cartes : Jardin, Parc aquatique, Cuisine, Chambre du maître, Salle de bain, Garage de nuit, plus Maison du maître pour le mode Boss.</li>
+              <li>Bots IA malins sur 3 niveaux (Recrue, Tactique, Élite) qui patrouillent, contournent, se mettent à couvert et sont étourdis par les bulles.</li>
+              <li>Commandes tactiles multipoint pensées pour téléphones et tablettes.</li>
+              <li>Disponible en neuf langues : English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
+            </ul>
+            <p>Jouez hors ligne à tout moment. Sans compte, sans connexion. Recommandé à partir de 13 ans.</p>
+            <h2 class="h5 fw-semibold mt-4">Télécharger</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Disponible sur Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Télécharger dans l’App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>
+              Bientôt disponible.
+            </p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-fr">
+<h2 class="h5 fw-semibold" id="support-fr">Assistance</h2>
+<p>Besoin d’aide avec Water Cat Dog ? Contacte-nous.</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">Contact</h3>
+<p>E-mail : <a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>. Indique le modèle de ton appareil, la version du système et une courte description du problème. Nous répondons généralement sous quelques jours ouvrés.</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=fr"
+                >Politique de confidentialité</a
+              > · <a class="link-dark" href="#support-fr">Assistance</a>
+              · © vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="de"
+            lang="de"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">Hunde gegen Katzen – Wasserpistolen-Duell in 3D</p>
+            <p>In Water Cat Dog treten Team Hund und Team Katze mit Wasserpistolen gegeneinander an. Spiele schnelle Offline-Matches gegen clevere KI-Bots, mach deine Gegner nass und gewinne den Wasserkrieg im Hinterhof.</p>
+            <ul>
+              <li>7 Wasserpistolen: Wassergewehr, Leises Wassergewehr, Wasser-Sniper, Wassersprüher, Wasser-Schrotflinte, Große Wasserpistole, Leise Wasserpistole. Jedes Team hat eigene Farben.</li>
+              <li>Wurfobjekte: Wasserbombe, Betäubungsblase, Rauchblase (gedrückt halten für weitere Würfe).</li>
+              <li>3 Modi: Teamkampf; Gießkanne (Katzen platzieren eine riesige Gießkanne, Hunde müssen sie rechtzeitig abdrehen); Boss: Der Besitzer (mit deinen Verbündeten gegen den Besitzer mit Besen, 3 Runden: Leicht, Schwer, Wütend).</li>
+              <li>7 Karten: Garten, Wasserpark, Küche, Schlafzimmer des Besitzers, Badezimmer, Garage bei Nacht, dazu Haus des Besitzers für den Boss-Modus.</li>
+              <li>Clevere KI-Bots in 3 Stufen (Rekrut, Taktisch, Elite), die patrouillieren, flankieren, in Deckung gehen und von Blasen betäubt werden.</li>
+              <li>Multitouch-Steuerung für Smartphones und Tablets.</li>
+              <li>In neun Sprachen verfügbar: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
+            </ul>
+            <p>Jederzeit offline spielbar. Kein Konto, keine Anmeldung. Empfohlen ab 13 Jahren.</p>
+            <h2 class="h5 fw-semibold mt-4">Download</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Jetzt bei Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Laden im App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>
+              Demnächst verfügbar.
+            </p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-de">
+<h2 class="h5 fw-semibold" id="support-de">Support</h2>
+<p>Brauchst du Hilfe mit Water Cat Dog? Schreib uns einfach.</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">Kontakt</h3>
+<p>E-Mail: <a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a>. Bitte gib dein Gerätemodell, die Betriebssystemversion und eine kurze Beschreibung des Problems an. Wir antworten in der Regel innerhalb weniger Werktage.</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=de"
+                >Datenschutzerklärung</a
+              > · <a class="link-dark" href="#support-de">Support</a>
+              · © vominhthongss
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="th"
+            lang="th"
+          >
+            <h1 class="display-6 fw-semibold mb-3">Water Cat Dog</h1>
+            <p class="lead text-secondary mb-4">ศึกปืนฉีดน้ำ 3D หมา VS แมว</p>
+            <p>ใน Water Cat Dog ทีมหมาและทีมแมวดวลกันด้วยปืนฉีดน้ำ เข้าแมตช์ออฟไลน์ได้ทันทีกับบอท AI สุดฉลาด ฉีดคู่แข่งให้เปียกโชก แล้วคว้าชัยในสงครามปืนฉีดน้ำหลังบ้าน</p>
+            <ul>
+              <li>ปืนฉีดน้ำ 7 แบบ: ปืนไรเฟิลน้ำ, ไรเฟิลน้ำเงียบ, สไนเปอร์น้ำ, ปืนพ่นน้ำ, ลูกซองน้ำ, ปืนพกน้ำใหญ่, ปืนพกน้ำเงียบ แต่ละทีมมีสีปืนเป็นของตัวเอง</li>
+              <li>ของขว้าง: ลูกโป่งน้ำ, ฟองมึนงง, ฟองควัน (กดค้างเพื่อขว้างไกลขึ้น)</li>
+              <li>3 โหมด: ศึกทีม, บัวรดน้ำ (ทีมแมววางบัวรดน้ำยักษ์ ทีมหมาต้องปิดให้ทันเวลา), ยิงเจ้าของ (คุณกับเพื่อนร่วมทีมสู้กับเจ้าของที่ถือไม้กวาด 3 รอบ: ง่าย ยาก โกรธจัด)</li>
+              <li>7 แผนที่: หลังบ้าน, สวนน้ำ, ห้องครัว, ห้องนอนเจ้าของ, ห้องน้ำ, โรงรถยามค่ำ และ บ้านเจ้าของ สำหรับโหมดยิงเจ้าของ</li>
+              <li>บอท AI 3 ระดับ (มือใหม่ ยุทธวิธี ระดับสูง) ที่ลาดตระเวน โอบล้อม หาที่กำบัง และมึนงงเมื่อโดนฟอง</li>
+              <li>ควบคุมด้วยมัลติทัช เหมาะกับโทรศัพท์และแท็บเล็ต</li>
+              <li>รองรับ 9 ภาษา: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย</li>
+            </ul>
+            <p>เล่นออฟไลน์ได้ทุกเมื่อ ไม่ต้องมีบัญชี ไม่ต้องล็อกอิน แนะนำสำหรับอายุ 13 ปีขึ้นไป</p>
+            <h2 class="h5 fw-semibold mt-4">ดาวน์โหลด</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >ดาวน์โหลดบน Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >ดาวน์โหลดบน App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>เร็ว ๆ นี้</p>
+<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-th">
+<h2 class="h5 fw-semibold" id="support-th">ฝ่ายช่วยเหลือ</h2>
+<p>ต้องการความช่วยเหลือเกี่ยวกับ Water Cat Dog? ติดต่อเราได้เลย</p>
+<h3 class="h6 fw-semibold mt-3 mb-1">ติดต่อ</h3>
+<p>อีเมล: <a class="link-dark" data-contact href="mailto:vominhthongss@gmail.com">vominhthongss@gmail.com</a> โปรดแจ้งรุ่นอุปกรณ์ เวอร์ชันระบบปฏิบัติการ และคำอธิบายปัญหาโดยย่อ โดยปกติเราจะตอบกลับภายในไม่กี่วันทำการ</p>
+</section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=th"
+                >นโยบายความเป็นส่วนตัว</a
+              > · <a class="link-dark" href="#support-th">ฝ่ายช่วยเหลือ</a>
+              · © vominhthongss
+            </footer>
+          </article>
+        </main>
+        <aside class="col-12 col-lg-5">
+          <div class="border-0 bg-transparent p-0">
+            <img
+              class="img-fluid rounded-0"
+              width="72"
+              height="72"
+              src="data:image/png;base64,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"
+              alt=" Water Cat Dog icon"
+            />
+            <div class="d-flex gap-3 overflow-auto py-3">
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="320"
+                height="180"
+                src="screenshots/01_backyard.webp"
+                alt="Water Cat Dog — Backyard"
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="320"
+                height="180"
+                src="screenshots/02_water_park.webp"
+                alt="Water Cat Dog — Water Park"
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="320"
+                height="180"
+                src="screenshots/03_kitchen.webp"
+                alt="Water Cat Dog — Kitchen"
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="320"
+                height="180"
+                src="screenshots/04_owner_bedroom.webp"
+                alt="Water Cat Dog — Owner&#x27;s Bedroom"
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="320"
+                height="180"
+                src="screenshots/05_night_garage.webp"
+                alt="Water Cat Dog — Night Garage"
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="320"
+                height="180"
+                src="screenshots/06_menu.webp"
+                alt="Water Cat Dog — Main menu"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <script>
+      // ==== Chỉ sửa ở đây ====
+      // Link Google Play: tạo từ package name, chạy được sau khi game lên Google Play.
+      const GOOGLE_PLAY_URL =
+        "https://play.google.com/store/apps/details?id=com.vominhthongss.watercatdog";
+      // Link App Store: để trống "" khi chưa có (nút sẽ ẩn). Có rồi thì dán vào, vd "https://apps.apple.com/app/id1234567890".
+      const APP_STORE_URL = "";
+      // true khi game đã lên store: ẩn dòng "Sắp ra mắt".
+      const RELEASED = false;
+      // Hình huy hiệu chính thức của 2 store: để chung thư mục với index.html.
+      const GOOGLE_PLAY_BADGE = "badge-google-play.png";
+      const APP_STORE_BADGE = "badge-app-store.svg";
+
+      (function () {
+        function trim(src, done) {
+          const im = new Image();
+          im.onload = () => {
+            try {
+              const w = im.naturalWidth || 600,
+                h = im.naturalHeight || 200;
+              const c = document.createElement("canvas");
+              c.width = w;
+              c.height = h;
+              const g = c.getContext("2d");
+              g.drawImage(im, 0, 0, w, h);
+              const px = g.getImageData(0, 0, w, h).data;
+              let x0 = w,
+                y0 = h,
+                x1 = -1,
+                y1 = -1;
+              for (let y = 0; y < h; y++)
+                for (let x = 0; x < w; x++) {
+                  if (px[(y * w + x) * 4 + 3] > 8) {
+                    if (x < x0) x0 = x;
+                    if (x > x1) x1 = x;
+                    if (y < y0) y0 = y;
+                    if (y > y1) y1 = y;
+                  }
+                }
+              if (x1 < 0) return done(src);
+              const o = document.createElement("canvas");
+              o.width = x1 - x0 + 1;
+              o.height = y1 - y0 + 1;
+              o.getContext("2d").drawImage(
+                c,
+                x0,
+                y0,
+                o.width,
+                o.height,
+                0,
+                0,
+                o.width,
+                o.height,
+              );
+              done(o.toDataURL("image/png"));
+            } catch (e) {
+              done(src);
+            }
+          };
+          im.onerror = () => done(null);
+          im.src = src;
+        }
+        function badge(a, url, img) {
+          if (url) {
+            a.href = url;
+            a.removeAttribute("aria-disabled");
+            a.style.pointerEvents = "";
+          } else {
+            a.removeAttribute("href");
+            a.setAttribute("aria-disabled", "true");
+            a.style.pointerEvents = "none";
+          }
+          a.hidden = false;
+          if (!img) return;
+          const label = a.textContent;
+          const apply = (src) => {
+            if (!src) return;
+            const el = document.createElement("img");
+            el.alt = label;
+            el.src = src;
+            el.height = 48;
+            el.style.height = "48px";
+            el.style.width = "auto";
+            el.className = "rounded-0 d-block";
+            a.dataset.hasBadge = "true";
+            a.replaceChildren(el);
+          };
+          if (/\.svg($|\?)/i.test(img)) apply(img);
+          else trim(img, apply);
+        }
+        for (const a of document.querySelectorAll("a[data-store=google]"))
+          badge(a, GOOGLE_PLAY_URL, GOOGLE_PLAY_BADGE);
+        for (const a of document.querySelectorAll("a[data-store=apple]"))
+          badge(a, APP_STORE_URL, APP_STORE_BADGE);
+        for (const p of document.querySelectorAll("[data-coming-soon]"))
+          p.hidden = RELEASED;
+
+        const LANGS = [
+          "en",
+          "vi",
+          "ja",
+          "ko",
+          "zh_CN",
+          "zh_TW",
+          "fr",
+          "de",
+          "th",
+        ];
+        const HTML_LANG = { zh_CN: "zh-Hans", zh_TW: "zh-Hant" };
+        function normalize(code) {
+          if (!code) return "";
+          const c = code.replace("-", "_");
+          if (LANGS.includes(c)) return c;
+          const low = code.toLowerCase();
+          if (low.startsWith("zh"))
+            return /hant|tw|hk|mo/.test(low) ? "zh_TW" : "zh_CN";
+          const base = low.split(/[-_]/)[0];
+          return LANGS.includes(base) ? base : "";
+        }
+        function show(id, push) {
+          for (const a of document.querySelectorAll("main article"))
+            a.classList.toggle("d-none", a.id !== id);
+          for (const b of document.querySelectorAll(
+            "nav[data-legacy-langs] button",
+          ))
+            b.setAttribute("aria-pressed", String(b.dataset.lang === id));
+          document.documentElement.lang = HTML_LANG[id] || id;
+          if (push) history.replaceState(null, "", "?lang=" + id);
+        }
+        for (const b of document.querySelectorAll(
+          "nav[data-legacy-langs] button",
+        )) {
+          b.addEventListener("click", () => {
+            show(b.dataset.lang, true);
+            window.scrollTo(0, 0);
+          });
+        }
+        window.addEventListener("hashchange", () => {
+          const n = normalize(location.hash.slice(1));
+          if (n) show(n, false);
+        });
+        const q =
+          new URLSearchParams(location.search).get("lang") ||
+          location.hash.slice(1);
+        show(normalize(q) || "en", false);
+      })();
+    </script>
+    <script src="../tools/assets/site-shell.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
