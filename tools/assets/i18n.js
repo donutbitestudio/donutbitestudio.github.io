@@ -492,7 +492,7 @@
       el.href=url.toString();
     }
     const picker=document.getElementById("language"); if(picker)picker.value=current;
-    document.title=t(document.body.dataset.editor==="true"?"pdfTitle":"tools")+" · vominhthongss";
+    document.title=t(document.body.dataset.editor==="true"?"pdfTitle":"tools")+" · donutbitestudio";
     for(const cb of listeners) cb(current);
   }
   function setLang(raw) {
