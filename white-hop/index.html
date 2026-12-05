@@ -1,476 +1,1346 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>White Hop</title>
-<link rel="icon" href="favicon.png">
-<meta name="description" content="White Hop — sunny slingshot hopping game: leap across crosswalk stripes on the way to school, land Perfect combos and collect outfits on Android and iOS. Support and FAQ.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-</head>
-<body class="bg-body-tertiary">
-<header class="navbar bg-body border-bottom border-secondary-subtle">
-  <div class="container d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-2 gap-md-4 py-3">
-    <a class="navbar-brand fw-semibold text-dark me-0 fs-5" href="../">donutbitestudio · White Hop</a>
-    <div class="d-flex flex-wrap align-items-center gap-3">
-      <a class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold" href="../" data-site-link="home" data-site-href="../">Home</a>
-      <a class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold" href="../tools/" data-site-link="tools" data-site-href="../tools/">Tools</a>
-      <label class="visually-hidden" for="site-language">Language</label>
-      <select id="site-language" class="form-select form-select-sm w-auto rounded-0" aria-label="Language"><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh_CN">简体中文</option><option value="zh_TW">繁體中文</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="th">ไทย</option></select>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>White Hop</title>
+    <link rel="icon" href="favicon.png" />
+    <meta
+      name="description"
+      content="White Hop — sunny slingshot hopping game: leap across crosswalk stripes on the way to school, land Perfect combos and collect outfits on Android and iOS. Support and FAQ."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-body-tertiary">
+    <header class="navbar bg-body border-bottom border-secondary-subtle">
+      <div
+        class="container d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-2 gap-md-4 py-3"
+      >
+        <a class="navbar-brand fw-semibold text-dark me-0 fs-5" href="../"
+          >White Hop</a
+        >
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <a
+            class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold"
+            href="../"
+            data-site-link="home"
+            data-site-href="../"
+            >Home</a
+          >
+          <a
+            class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold"
+            href="../tools/"
+            data-site-link="tools"
+            data-site-href="../tools/"
+            >Tools</a
+          >
+          <label class="visually-hidden" for="site-language">Language</label>
+          <select
+            id="site-language"
+            class="form-select form-select-sm w-auto rounded-0"
+            aria-label="Language"
+          >
+            <option value="en">English</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="zh_CN">简体中文</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="th">ไทย</option>
+          </select>
+        </div>
+      </div>
+      <nav class="d-none" data-legacy-langs aria-label="Language">
+        <button data-lang="en">English</button>
+        <button data-lang="vi">Tiếng Việt</button>
+        <button data-lang="ja">日本語</button>
+        <button data-lang="ko">한국어</button>
+        <button data-lang="zh_CN">简体中文</button>
+        <button data-lang="zh_TW">繁體中文</button>
+        <button data-lang="fr">Français</button>
+        <button data-lang="de">Deutsch</button>
+        <button data-lang="th">ไทย</button>
+      </nav>
+    </header>
+    <div class="container py-4 py-md-5">
+      <div class="row g-4 align-items-start">
+        <main class="col-12 col-lg-7">
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5"
+            id="en"
+            lang="en"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">
+              Sunny Pedestrian Hop Adventure
+            </p>
+            <p>
+              Pull back like a slingshot, steer left or right and leap across
+              the white stripes of a sunny crosswalk on the way to school. Land
+              dead-center for Perfect bonuses and long combos — but miss a
+              stripe and Mom will march you straight to class!
+            </p>
+            <ul>
+              <li>
+                One-finger slingshot controls: pull down anywhere to aim,
+                release to hop.
+              </li>
+              <li>
+                Perfect center landings, combo streaks and a best-score record
+                to beat.
+              </li>
+              <li>
+                Six charming outfits — from Rainy Frog to Star Astronaut —
+                bought with in-game coins or unlocked through missions.
+              </li>
+              <li>
+                Missions that reward skill: hop streaks, Perfect landings and
+                combo goals.
+              </li>
+              <li>
+                Adjustable touch sensitivity, music volume, sound effects and
+                landing screen shake.
+              </li>
+              <li>Non-violent, all-ages gameplay that works offline.</li>
+              <li>Optional short ad for +25 bonus coins after a run.</li>
+              <li>
+                Available in nine languages: English, Tiếng Việt, 日本語,
+                한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.
+              </li>
+            </ul>
+            <p>No account, no login — just open the app and start hopping.</p>
+            <h2 class="h5 fw-semibold mt-4">Download</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Get it on Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Download on the App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>Coming soon.</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-en"
+            >
+              <h2 class="h5 fw-semibold" id="support-en">Support</h2>
+              <p>
+                Need help with White Hop? Check the answers below or contact us.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Where is my progress saved?
+              </h3>
+              <p class="mb-2">
+                Your best score, coins, outfits, missions and settings are saved
+                only on your device. There is no account or cloud sync, so
+                uninstalling the app or clearing its data resets your progress.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                How do I change the language?
+              </h3>
+              <p class="mb-2">
+                Open <b>Settings</b> on the main screen and tap a language under
+                <b>Language</b>. The game uses your device language by default.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                The slingshot feels too strong or too weak.
+              </h3>
+              <p class="mb-2">
+                Adjust <b>Touch Sensitivity</b> in <b>Settings</b>. Tap
+                <b>Restore Defaults</b> to go back to the original values.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Can I play offline?</h3>
+              <p class="mb-2">
+                Yes. White Hop works without an internet connection; ads simply
+                do not appear while you are offline.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                How do I change my ad privacy choices?
+              </h3>
+              <p class="mb-2">
+                If you are in the EEA, the UK or Switzerland, open
+                <b>Settings</b> and tap <b>Ad privacy options</b>. Watching
+                rewarded ads is always optional.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Are there in-app purchases?
+              </h3>
+              <p class="mb-2">
+                No. Coins are earned only by playing and cannot be bought with
+                real money.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Contact</h3>
+              <p>
+                Email:
+                <a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >. Please include your device model, operating system version
+                and a short description of the problem. We usually reply within
+                a few business days.
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=en">Privacy Policy</a>
+              · <a class="link-dark" href="#support-en">Support</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="vi"
+            lang="vi"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">Đường Phố Đi Bộ Vui Nhộn</p>
+            <p>
+              Kéo căng như ná cao su, lắc trái phải rồi bật nhảy qua từng vạch
+              trắng trên con đường đi bộ đầy nắng trên đường tới trường. Đáp
+              trúng chính giữa để nhận Hoàn hảo và nối dài chuỗi combo — nhưng
+              hụt một vạch là Mẹ dắt thẳng tới trường liền!
+            </p>
+            <ul>
+              <li>
+                Điều khiển ná cao su bằng một ngón tay: kéo xuống ở bất kỳ đâu
+                để ngắm, thả tay để nhảy.
+              </li>
+              <li>Đáp Hoàn hảo, chuỗi combo và kỷ lục điểm để phá.</li>
+              <li>
+                Sáu bộ trang phục dễ thương — từ Áo Mưa Ếch Xanh tới Phi Hành
+                Gia Nhí — mua bằng xu trong game hoặc mở khóa qua nhiệm vụ.
+              </li>
+              <li>
+                Nhiệm vụ thử thách kỹ năng: chuỗi nhảy, số lần đáp Hoàn hảo và
+                mục tiêu combo.
+              </li>
+              <li>
+                Tùy chỉnh độ nhạy khi chạm, âm lượng nhạc nền, hiệu ứng và rung
+                màn hình khi đáp.
+              </li>
+              <li>
+                Nội dung lành mạnh cho mọi lứa tuổi, không bạo lực, chơi được
+                ngoại tuyến.
+              </li>
+              <li>
+                Xem quảng cáo ngắn tùy chọn để nhận thêm +25 xu sau mỗi lượt.
+              </li>
+              <li>
+                Hỗ trợ chín ngôn ngữ: English, Tiếng Việt, 日本語, 한국어,
+                简体中文, 繁體中文, Français, Deutsch, ไทย.
+              </li>
+            </ul>
+            <p>
+              Không cần tài khoản, không cần đăng nhập — mở app là nhảy liền.
+            </p>
+            <h2 class="h5 fw-semibold mt-4">Tải về</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Tải trên Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Tải trên App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>Sắp ra mắt.</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-vi"
+            >
+              <h2 class="h5 fw-semibold" id="support-vi">Hỗ trợ</h2>
+              <p>
+                Cần giúp đỡ khi chơi White Hop? Xem các câu trả lời bên dưới
+                hoặc liên hệ với chúng tôi.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Tiến trình chơi được lưu ở đâu?
+              </h3>
+              <p class="mb-2">
+                Kỷ lục, xu, trang phục, nhiệm vụ và cài đặt chỉ được lưu trên
+                thiết bị của bạn. Game không có tài khoản hay đồng bộ đám mây,
+                nên gỡ ứng dụng hoặc xóa dữ liệu sẽ làm mất tiến trình.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Làm sao đổi ngôn ngữ?</h3>
+              <p class="mb-2">
+                Mở <b>Cài đặt</b> ở màn hình chính và chọn ngôn ngữ trong mục
+                <b>Ngôn ngữ</b>. Mặc định game dùng ngôn ngữ của thiết bị.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Kéo ná quá mạnh hoặc quá yếu?
+              </h3>
+              <p class="mb-2">
+                Chỉnh <b>Độ nhạy khi chạm</b> trong <b>Cài đặt</b>. Bấm
+                <b>Khôi phục mặc định</b> để trở về giá trị ban đầu.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Có chơi ngoại tuyến được không?
+              </h3>
+              <p class="mb-2">
+                Được. White Hop chơi được khi không có mạng; khi đó quảng cáo sẽ
+                không hiển thị.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Làm sao thay đổi lựa chọn quyền riêng tư quảng cáo?
+              </h3>
+              <p class="mb-2">
+                Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ,
+                mở <b>Cài đặt</b> và bấm <b>Tùy chọn quảng cáo</b>. Xem quảng
+                cáo có thưởng luôn là tùy chọn.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Game có mua hàng trong ứng dụng không?
+              </h3>
+              <p class="mb-2">
+                Không. Xu chỉ kiếm được khi chơi và không thể mua bằng tiền
+                thật.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Liên hệ</h3>
+              <p>
+                Email:
+                <a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >. Vui lòng ghi kèm dòng máy, phiên bản hệ điều hành và mô tả
+                ngắn về lỗi. Chúng tôi thường phản hồi trong vài ngày làm việc.
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=vi"
+                >Chính sách bảo mật</a
+              >
+              · <a class="link-dark" href="#support-vi">Hỗ trợ</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="ja"
+            lang="ja"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">わくわく歩行者天国ジャンプ</p>
+            <p>
+              パチンコのように引っ張って左右に狙いを定め、通学路の日当たりのよい横断歩道の白線をぴょんぴょん飛び越えよう。ど真ん中に着地すればパーフェクトボーナスとコンボ！でも白線を外すと、ママにそのまま学校へ連れて行かれちゃう！
+            </p>
+            <ul>
+              <li>
+                指一本のパチンコ操作：画面のどこでも下に引いて狙い、離してジャンプ。
+              </li>
+              <li>パーフェクト着地、コンボ連続、自己ベスト更新に挑戦。</li>
+              <li>
+                「カエルレインコート」から「ちび宇宙飛行士」まで、ゲーム内コインやミッションで手に入る6種類の衣装。
+              </li>
+              <li>
+                連続ジャンプ、パーフェクト着地、コンボ目標など腕前を試すミッション。
+              </li>
+              <li>
+                タッチ感度、BGM・効果音の音量、着地時の画面振動を調整可能。
+              </li>
+              <li>暴力表現なしの全年齢向け。オフラインでも遊べます。</li>
+              <li>プレイ後に任意の短い広告を見るとボーナス+25コイン。</li>
+              <li>
+                9言語対応：English、Tiếng
+                Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。
+              </li>
+            </ul>
+            <p>
+              アカウント登録もログインも不要。アプリを開いてすぐにジャンプ！
+            </p>
+            <h2 class="h5 fw-semibold mt-4">ダウンロード</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Google Play で手に入れよう</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >App Store からダウンロード</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>近日公開。</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-ja"
+            >
+              <h2 class="h5 fw-semibold" id="support-ja">サポート</h2>
+              <p>
+                White Hop
+                でお困りですか？下のよくある質問をご覧いただくか、お問い合わせください。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                進行状況はどこに保存されますか？
+              </h3>
+              <p class="mb-2">
+                ベストスコア、コイン、衣装、ミッション、設定はお使いの端末にのみ保存されます。アカウントやクラウド同期はないため、アプリを削除したりデータを消去したりすると進行状況はリセットされます。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">言語を変更するには？</h3>
+              <p class="mb-2">
+                メイン画面の<b>せってい</b>を開き、<b>言語</b>から選んでください。初期状態では端末の言語が使われます。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                パチンコが強すぎる・弱すぎる。
+              </h3>
+              <p class="mb-2">
+                <b>せってい</b
+                >の<b>タッチ感度</b>で調整できます。<b>初期設定に戻す</b>で元の値に戻ります。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">オフラインで遊べますか？</h3>
+              <p class="mb-2">
+                はい。インターネットに接続していなくても遊べます。オフライン中は広告が表示されません。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                広告のプライバシー設定を変更するには？
+              </h3>
+              <p class="mb-2">
+                欧州経済領域・英国・スイスにお住まいの場合は、<b>せってい</b>の<b>広告のプライバシー設定</b>から変更できます。リワード広告の視聴は常に任意です。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                アプリ内課金はありますか？
+              </h3>
+              <p class="mb-2">
+                ありません。コインはプレイでのみ獲得でき、実際のお金で購入することはできません。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">お問い合わせ</h3>
+              <p>
+                メール：<a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >。端末の機種、OSのバージョン、問題の簡単な説明を添えてください。通常、数営業日以内に返信します。
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=ja"
+                >プライバシーポリシー</a
+              >
+              · <a class="link-dark" href="#support-ja">サポート</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="ko"
+            lang="ko"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">햇살 가득 보행자 거리 점프</p>
+            <p>
+              새총처럼 당기고 좌우로 조준해 등굣길 햇살 가득한 횡단보도의 흰
+              줄을 폴짝폴짝 건너 보세요. 한가운데에 착지하면 퍼펙트 보너스와
+              콤보! 하지만 줄을 놓치면 엄마 손에 이끌려 바로 학교로 가게 돼요!
+            </p>
+            <ul>
+              <li>
+                한 손가락 새총 조작: 화면 어디서나 아래로 당겨 조준하고 손을
+                떼면 점프.
+              </li>
+              <li>퍼펙트 착지, 연속 콤보, 최고 기록 갱신에 도전.</li>
+              <li>
+                '개구리 우비'부터 '꼬마 우주인'까지, 게임 코인이나 미션으로 얻는
+                6가지 의상.
+              </li>
+              <li>
+                연속 점프, 퍼펙트 착지, 콤보 목표 등 실력을 시험하는 미션.
+              </li>
+              <li>터치 감도, 배경음악·효과음 볼륨, 착지 화면 흔들림 조절.</li>
+              <li>폭력 없는 전 연령 게임, 오프라인 플레이 지원.</li>
+              <li>판이 끝난 뒤 선택형 짧은 광고를 보면 보너스 +25 코인.</li>
+              <li>
+                9개 언어 지원: English, Tiếng Việt, 日本語, 한국어, 简体中文,
+                繁體中文, Français, Deutsch, ไทย.
+              </li>
+            </ul>
+            <p>계정도 로그인도 필요 없습니다. 앱을 열고 바로 점프하세요.</p>
+            <h2 class="h5 fw-semibold mt-4">다운로드</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Google Play에서 받기</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >App Store에서 다운로드</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>곧 출시됩니다.</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-ko"
+            >
+              <h2 class="h5 fw-semibold" id="support-ko">지원</h2>
+              <p>
+                White Hop 이용 중 도움이 필요하신가요? 아래 답변을 확인하거나
+                문의해 주세요.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                진행 상황은 어디에 저장되나요?
+              </h3>
+              <p class="mb-2">
+                최고 기록, 코인, 의상, 미션, 설정은 기기에만 저장됩니다.
+                계정이나 클라우드 동기화가 없으므로 앱을 삭제하거나 데이터를
+                지우면 진행 상황이 초기화됩니다.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">언어는 어떻게 바꾸나요?</h3>
+              <p class="mb-2">
+                메인 화면에서 <b>설정</b>을 열고 <b>언어</b>에서 원하는 언어를
+                누르세요. 기본값은 기기 언어입니다.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                새총이 너무 세거나 약해요.
+              </h3>
+              <p class="mb-2">
+                <b>설정</b>의 <b>터치 감도</b>를 조절하세요.
+                <b>기본값 복원</b>을 누르면 처음 값으로 돌아갑니다.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                오프라인에서도 할 수 있나요?
+              </h3>
+              <p class="mb-2">
+                네. 인터넷 연결 없이도 플레이할 수 있으며, 오프라인일 때는
+                광고가 표시되지 않습니다.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                광고 개인정보 설정은 어떻게 바꾸나요?
+              </h3>
+              <p class="mb-2">
+                유럽경제지역, 영국 또는 스위스에 계신 경우 <b>설정</b>에서
+                <b>광고 개인정보 설정</b>을 누르세요. 보상형 광고 시청은 언제나
+                선택 사항입니다.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">인앱 결제가 있나요?</h3>
+              <p class="mb-2">
+                없습니다. 코인은 플레이로만 얻을 수 있으며 실제 돈으로 구매할 수
+                없습니다.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">문의</h3>
+              <p>
+                이메일:
+                <a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >. 기기 모델, OS 버전, 문제에 대한 간단한 설명을 함께 보내
+                주세요. 보통 영업일 기준 며칠 이내에 답변드립니다.
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=ko"
+                >개인정보 처리방침</a
+              >
+              · <a class="link-dark" href="#support-ko">지원</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="zh_CN"
+            lang="zh-Hans"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">阳光步行街趣味弹射</p>
+            <p>
+              像弹弓一样向后拉、左右瞄准，在上学路上阳光明媚的斑马线上跳过一道道白线。正中落地可获得完美加分和连击——但要是踩空，妈妈就会直接把你拉去学校！
+            </p>
+            <ul>
+              <li>单指弹弓操作：在屏幕任意位置向下拉来瞄准，松手即可起跳。</li>
+              <li>完美落地、连击和最高纪录等你挑战。</li>
+              <li>
+                从“青蛙小雨衣”到“小小宇航员”，六套可爱服装可用游戏金币购买或通过任务解锁。
+              </li>
+              <li>考验技巧的任务：连续跳跃、完美落地和连击目标。</li>
+              <li>可调节触控灵敏度、背景音乐和音效音量以及落地震屏效果。</li>
+              <li>无暴力、适合全年龄，支持离线游玩。</li>
+              <li>每局结束后可选择观看短广告获得 +25 金币奖励。</li>
+              <li>
+                支持九种语言：English、Tiếng
+                Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。
+              </li>
+            </ul>
+            <p>无需账号、无需登录——打开应用即可开跳。</p>
+            <h2 class="h5 fw-semibold mt-4">下载</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >前往 Google Play 下载</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >前往 App Store 下载</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>即将推出。</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-zh_CN"
+            >
+              <h2 class="h5 fw-semibold" id="support-zh_CN">支持</h2>
+              <p>使用 White Hop 遇到问题？请查看下方解答或联系我们。</p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">游戏进度保存在哪里？</h3>
+              <p class="mb-2">
+                最高纪录、金币、服装、任务和设置仅保存在你的设备上。游戏没有账号或云同步，卸载应用或清除数据会重置进度。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">如何更改语言？</h3>
+              <p class="mb-2">
+                在主界面打开<b>设置</b>，在<b>语言选择</b>中点选语言。默认使用设备语言。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">弹弓力度太大或太小？</h3>
+              <p class="mb-2">
+                在<b>设置</b>中调节<b>触控灵敏度</b>。点击<b>恢复默认设置</b>可回到初始数值。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">可以离线玩吗？</h3>
+              <p class="mb-2">
+                可以。White Hop 无需联网即可游玩，离线时不会显示广告。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">如何更改广告隐私选项？</h3>
+              <p class="mb-2">
+                如果你位于欧洲经济区、英国或瑞士，请打开<b>设置</b>并点击<b>广告隐私选项</b>。观看激励广告始终是可选的。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">有应用内购买吗？</h3>
+              <p class="mb-2">
+                没有。金币只能通过游戏获得，无法用真实货币购买。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">联系我们</h3>
+              <p>
+                邮箱：<a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >。请附上设备型号、系统版本以及问题的简要描述。我们通常会在几个工作日内回复。
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=zh_CN">隐私政策</a> ·
+              <a class="link-dark" href="#support-zh_CN">支持</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="zh_TW"
+            lang="zh-Hant"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">陽光步行街趣味彈射</p>
+            <p>
+              像彈弓一樣往後拉、左右瞄準，在上學路上陽光燦爛的斑馬線上跳過一道道白線。正中落地可獲得完美加分與連擊——但要是踩空，媽媽就會直接把你拉去學校！
+            </p>
+            <ul>
+              <li>單指彈弓操作：在畫面任意位置往下拉來瞄準，放開即可起跳。</li>
+              <li>完美落地、連擊與最高紀錄等你挑戰。</li>
+              <li>
+                從「青蛙小雨衣」到「小小太空人」，六套可愛服裝可用遊戲金幣購買或透過任務解鎖。
+              </li>
+              <li>考驗技巧的任務：連續跳躍、完美落地與連擊目標。</li>
+              <li>
+                可調整觸控靈敏度、背景音樂與音效音量，以及落地震動畫面效果。
+              </li>
+              <li>無暴力、適合全年齡，支援離線遊玩。</li>
+              <li>每局結束後可選擇觀看短廣告獲得 +25 金幣獎勵。</li>
+              <li>
+                支援九種語言：English、Tiếng
+                Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。
+              </li>
+            </ul>
+            <p>無需帳號、無需登入——打開 App 就能開跳。</p>
+            <h2 class="h5 fw-semibold mt-4">下載</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >前往 Google Play 下載</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >前往 App Store 下載</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>即將推出。</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-zh_TW"
+            >
+              <h2 class="h5 fw-semibold" id="support-zh_TW">支援</h2>
+              <p>使用 White Hop 遇到問題？請查看下方解答或與我們聯絡。</p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">遊戲進度儲存在哪裡？</h3>
+              <p class="mb-2">
+                最高紀錄、金幣、服裝、任務與設定僅儲存在你的裝置上。遊戲沒有帳號或雲端同步，解除安裝
+                App 或清除資料會重設進度。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">如何變更語言？</h3>
+              <p class="mb-2">
+                在主畫面開啟<b>設定</b>，在<b>語言選擇</b>中點選語言。預設使用裝置語言。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">彈弓力道太大或太小？</h3>
+              <p class="mb-2">
+                在<b>設定</b>中調整<b>觸控靈敏度</b>。點選<b>恢復預設值</b>可回到初始數值。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">可以離線玩嗎？</h3>
+              <p class="mb-2">
+                可以。White Hop 不需連網即可遊玩，離線時不會顯示廣告。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">如何變更廣告隱私選項？</h3>
+              <p class="mb-2">
+                如果你位於歐洲經濟區、英國或瑞士，請開啟<b>設定</b>並點選<b>廣告隱私選項</b>。觀看獎勵廣告一律為自願。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">有 App 內購買嗎？</h3>
+              <p class="mb-2">
+                沒有。金幣只能透過遊戲取得，無法用真實貨幣購買。
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">聯絡我們</h3>
+              <p>
+                電子郵件：<a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >。請附上裝置型號、系統版本以及問題的簡要說明。我們通常會在幾個工作天內回覆。
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=zh_TW">隱私權政策</a>
+              · <a class="link-dark" href="#support-zh_TW">支援</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="fr"
+            lang="fr"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">
+              L’aventure des passages piétons
+            </p>
+            <p>
+              Tire comme avec un lance-pierre, vise à gauche ou à droite et
+              saute de bande blanche en bande blanche sur le passage piéton
+              ensoleillé qui mène à l’école. Atterris pile au centre pour des
+              bonus Parfait et de longs combos — mais rate une bande et Maman
+              t’emmène droit en classe !
+            </p>
+            <ul>
+              <li>
+                Contrôle au lance-pierre d’un seul doigt : tire vers le bas
+                n’importe où pour viser, relâche pour sauter.
+              </li>
+              <li>
+                Atterrissages parfaits au centre, combos et record personnel à
+                battre.
+              </li>
+              <li>
+                Six tenues adorables — de la Grenouille de pluie au Petit
+                astronaute — à acheter avec des pièces du jeu ou à débloquer par
+                des missions.
+              </li>
+              <li>
+                Des missions qui récompensent l’adresse : séries de sauts,
+                atterrissages parfaits et objectifs de combo.
+              </li>
+              <li>
+                Sensibilité tactile, volume de la musique et des effets,
+                tremblement à l’atterrissage réglables.
+              </li>
+              <li>
+                Un jeu sans violence pour tous les âges, jouable hors ligne.
+              </li>
+              <li>
+                Une courte pub facultative pour +25 pièces bonus après une
+                partie.
+              </li>
+              <li>
+                Disponible en neuf langues : English, Tiếng Việt, 日本語,
+                한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.
+              </li>
+            </ul>
+            <p>
+              Pas de compte, pas de connexion — ouvre l’application et commence
+              à sauter.
+            </p>
+            <h2 class="h5 fw-semibold mt-4">Télécharger</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Disponible sur Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Télécharger dans l’App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>
+              Bientôt disponible.
+            </p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-fr"
+            >
+              <h2 class="h5 fw-semibold" id="support-fr">Assistance</h2>
+              <p>
+                Besoin d’aide avec White Hop ? Consulte les réponses ci-dessous
+                ou contacte-nous.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Où ma progression est-elle enregistrée ?
+              </h3>
+              <p class="mb-2">
+                Ton meilleur score, tes pièces, tes tenues, tes missions et tes
+                réglages sont enregistrés uniquement sur ton appareil. Il n’y a
+                ni compte ni synchronisation en ligne : désinstaller
+                l’application ou effacer ses données réinitialise ta
+                progression.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Comment changer la langue ?
+              </h3>
+              <p class="mb-2">
+                Ouvre <b>Réglages</b> sur l’écran principal et touche une langue
+                sous <b>Langue</b>. Le jeu utilise par défaut la langue de ton
+                appareil.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Le lance-pierre est trop fort ou trop faible.
+              </h3>
+              <p class="mb-2">
+                Règle la <b>Sensibilité tactile</b> dans <b>Réglages</b>. Touche
+                <b>Réglages par défaut</b> pour revenir aux valeurs d’origine.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Puis-je jouer hors ligne ?
+              </h3>
+              <p class="mb-2">
+                Oui. White Hop fonctionne sans connexion Internet ; les pubs ne
+                s’affichent simplement pas hors ligne.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Comment modifier mes choix de confidentialité publicitaire ?
+              </h3>
+              <p class="mb-2">
+                Si tu te trouves dans l’EEE, au Royaume-Uni ou en Suisse, ouvre
+                <b>Réglages</b> et touche <b>Confidentialité des pubs</b>.
+                Regarder des pubs avec récompense est toujours facultatif.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Y a-t-il des achats intégrés ?
+              </h3>
+              <p class="mb-2">
+                Non. Les pièces se gagnent uniquement en jouant et ne peuvent
+                pas être achetées avec de l’argent réel.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Contact</h3>
+              <p>
+                E-mail :
+                <a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >. Indique le modèle de ton appareil, la version du système et
+                une courte description du problème. Nous répondons généralement
+                sous quelques jours ouvrés.
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=fr"
+                >Politique de confidentialité</a
+              >
+              · <a class="link-dark" href="#support-fr">Assistance</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="de"
+            lang="de"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">
+              Sonniges Zebrastreifen-Abenteuer
+            </p>
+            <p>
+              Zieh wie bei einer Schleuder, ziel nach links oder rechts und hüpf
+              über die weißen Streifen eines sonnigen Zebrastreifens auf dem Weg
+              zur Schule. Lande genau in der Mitte für Perfekt-Boni und lange
+              Combos – aber verpasst du einen Streifen, bringt dich Mama direkt
+              in den Unterricht!
+            </p>
+            <ul>
+              <li>
+                Schleuder-Steuerung mit einem Finger: irgendwo nach unten ziehen
+                zum Zielen, loslassen zum Hüpfen.
+              </li>
+              <li>
+                Perfekte Landungen in der Mitte, Combo-Serien und ein Rekord,
+                den es zu schlagen gilt.
+              </li>
+              <li>
+                Sechs niedliche Outfits – vom Regenfrosch bis zum Kleinen
+                Astronauten – mit Spielmünzen kaufen oder durch Missionen
+                freischalten.
+              </li>
+              <li>
+                Missionen, die Geschick belohnen: Sprungserien, perfekte
+                Landungen und Combo-Ziele.
+              </li>
+              <li>
+                Einstellbare Touch-Empfindlichkeit, Musik- und Effektlautstärke
+                sowie Bildschirmwackeln bei der Landung.
+              </li>
+              <li>
+                Gewaltfreies Spiel für alle Altersgruppen, auch offline
+                spielbar.
+              </li>
+              <li>
+                Optionale kurze Werbung für +25 Bonusmünzen nach einer Runde.
+              </li>
+              <li>
+                In neun Sprachen verfügbar: English, Tiếng Việt, 日本語, 한국어,
+                简体中文, 繁體中文, Français, Deutsch, ไทย.
+              </li>
+            </ul>
+            <p>
+              Kein Konto, keine Anmeldung – einfach die App öffnen und
+              loshüpfen.
+            </p>
+            <h2 class="h5 fw-semibold mt-4">Download</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >Jetzt bei Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >Laden im App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>
+              Demnächst verfügbar.
+            </p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-de"
+            >
+              <h2 class="h5 fw-semibold" id="support-de">Support</h2>
+              <p>
+                Brauchst du Hilfe mit White Hop? Sieh dir die Antworten unten an
+                oder kontaktiere uns.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Wo wird mein Fortschritt gespeichert?
+              </h3>
+              <p class="mb-2">
+                Rekord, Münzen, Outfits, Missionen und Einstellungen werden nur
+                auf deinem Gerät gespeichert. Es gibt weder Konto noch
+                Cloud-Synchronisierung – wenn du die App deinstallierst oder
+                ihre Daten löschst, wird dein Fortschritt zurückgesetzt.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Wie ändere ich die Sprache?
+              </h3>
+              <p class="mb-2">
+                Öffne <b>Einstellungen</b> im Hauptbildschirm und tippe unter
+                <b>Sprache</b> auf eine Sprache. Standardmäßig nutzt das Spiel
+                die Sprache deines Geräts.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Die Schleuder ist zu stark oder zu schwach.
+              </h3>
+              <p class="mb-2">
+                Passe die <b>Touch-Empfindlichkeit</b> in den
+                <b>Einstellungen</b> an. Mit
+                <b>Standard wiederherstellen</b> kehrst du zu den ursprünglichen
+                Werten zurück.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Kann ich offline spielen?
+              </h3>
+              <p class="mb-2">
+                Ja. White Hop funktioniert ohne Internetverbindung; offline wird
+                einfach keine Werbung angezeigt.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                Wie ändere ich meine Werbe-Datenschutzeinstellungen?
+              </h3>
+              <p class="mb-2">
+                Wenn du dich im EWR, im Vereinigten Königreich oder in der
+                Schweiz befindest, öffne <b>Einstellungen</b> und tippe auf
+                <b>Werbe-Datenschutz</b>. Belohnte Werbung anzusehen ist immer
+                freiwillig.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Gibt es In-App-Käufe?</h3>
+              <p class="mb-2">
+                Nein. Münzen gibt es nur durchs Spielen; sie können nicht mit
+                echtem Geld gekauft werden.
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">Kontakt</h3>
+              <p>
+                E-Mail:
+                <a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >. Bitte gib dein Gerätemodell, die Betriebssystemversion und
+                eine kurze Beschreibung des Problems an. Wir antworten in der
+                Regel innerhalb weniger Werktage.
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=de"
+                >Datenschutzerklärung</a
+              >
+              · <a class="link-dark" href="#support-de">Support</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+          <article
+            class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none"
+            id="th"
+            lang="th"
+          >
+            <h1 class="display-6 fw-semibold mb-3">White Hop</h1>
+            <p class="lead text-secondary mb-4">ผจญภัยถนนคนเดินแสนสนุก</p>
+            <p>
+              ดึงเหมือนหนังสติ๊ก เล็งซ้ายขวา
+              แล้วกระโดดข้ามแถบขาวบนทางม้าลายแดดสดใสระหว่างทางไปโรงเรียน
+              ลงกลางแถบพอดีเพื่อรับโบนัสเพอร์เฟกต์และคอมโบยาว ๆ
+              แต่ถ้าพลาดแถบเมื่อไร คุณแม่จะจูงไปโรงเรียนทันที!
+            </p>
+            <ul>
+              <li>
+                ควบคุมหนังสติ๊กด้วยนิ้วเดียว: ดึงลงตรงไหนก็ได้เพื่อเล็ง
+                ปล่อยนิ้วเพื่อกระโดด
+              </li>
+              <li>ลงเพอร์เฟกต์ ต่อคอมโบ และทำลายสถิติสูงสุดของตัวเอง</li>
+              <li>
+                ชุดน่ารัก 6 แบบ ตั้งแต่ชุดกันฝนกบน้อยจนถึงนักบินอวกาศจิ๋ว
+                ซื้อด้วยเหรียญในเกมหรือปลดล็อกจากภารกิจ
+              </li>
+              <li>
+                ภารกิจวัดฝีมือ: กระโดดต่อเนื่อง ลงเพอร์เฟกต์ และเป้าหมายคอมโบ
+              </li>
+              <li>
+                ปรับความไวการสัมผัส ระดับเสียงเพลงและเอฟเฟกต์
+                และการสั่นหน้าจอเมื่อลงพื้นได้
+              </li>
+              <li>ไม่มีความรุนแรง เล่นได้ทุกวัย และเล่นออฟไลน์ได้</li>
+              <li>
+                ดูโฆษณาสั้น ๆ (ไม่บังคับ) หลังจบรอบเพื่อรับโบนัส +25 เหรียญ
+              </li>
+              <li>
+                รองรับ 9 ภาษา: English, Tiếng Việt, 日本語, 한국어, 简体中文,
+                繁體中文, Français, Deutsch, ไทย
+              </li>
+            </ul>
+            <p>ไม่ต้องมีบัญชี ไม่ต้องล็อกอิน เปิดแอปแล้วกระโดดได้เลย</p>
+            <h2 class="h5 fw-semibold mt-4">ดาวน์โหลด</h2>
+            <p class="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <a class="link-dark" data-store="google" href="#"
+                >ดาวน์โหลดบน Google Play</a
+              >
+              <a class="link-dark" data-store="apple" href="#"
+                >ดาวน์โหลดบน App Store</a
+              >
+            </p>
+            <p class="small text-secondary" data-coming-soon>เร็ว ๆ นี้</p>
+            <section
+              class="border-top border-secondary-subtle mt-4 pt-3"
+              aria-labelledby="support-th"
+            >
+              <h2 class="h5 fw-semibold" id="support-th">ฝ่ายช่วยเหลือ</h2>
+              <p>
+                ต้องการความช่วยเหลือเกี่ยวกับ White Hop?
+                ดูคำตอบด้านล่างหรือติดต่อเรา
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                ความคืบหน้าในเกมถูกบันทึกไว้ที่ไหน?
+              </h3>
+              <p class="mb-2">
+                สถิติสูงสุด เหรียญ ชุด ภารกิจ
+                และการตั้งค่าจะถูกบันทึกไว้ในอุปกรณ์ของคุณเท่านั้น
+                ไม่มีบัญชีหรือการซิงก์คลาวด์
+                การลบแอปหรือล้างข้อมูลจะทำให้ความคืบหน้าหายไป
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">เปลี่ยนภาษาได้อย่างไร?</h3>
+              <p class="mb-2">
+                เปิด <b>ตั้งค่า</b> ที่หน้าหลัก แล้วเลือกภาษาในหัวข้อ
+                <b>ภาษา</b> ค่าเริ่มต้นจะใช้ภาษาของอุปกรณ์
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                หนังสติ๊กแรงหรือเบาเกินไป
+              </h3>
+              <p class="mb-2">
+                ปรับ <b>ความไวการสัมผัส</b> ใน <b>ตั้งค่า</b> กด
+                <b>คืนค่าเริ่มต้น</b> เพื่อกลับไปใช้ค่าเดิม
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">เล่นออฟไลน์ได้ไหม?</h3>
+              <p class="mb-2">
+                ได้ White Hop เล่นได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต
+                และจะไม่แสดงโฆษณาขณะออฟไลน์
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">
+                เปลี่ยนตัวเลือกความเป็นส่วนตัวของโฆษณาได้อย่างไร?
+              </h3>
+              <p class="mb-2">
+                หากคุณอยู่ในเขตเศรษฐกิจยุโรป สหราชอาณาจักร หรือสวิตเซอร์แลนด์
+                ให้เปิด <b>ตั้งค่า</b> แล้วกด
+                <b>ตัวเลือกความเป็นส่วนตัวของโฆษณา</b>
+                การดูโฆษณาแบบมีรางวัลเป็นทางเลือกเสมอ
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">มีการซื้อในแอปไหม?</h3>
+              <p class="mb-2">
+                ไม่มี เหรียญได้จากการเล่นเท่านั้นและไม่สามารถซื้อด้วยเงินจริงได้
+              </p>
+              <h3 class="h6 fw-semibold mt-3 mb-1">ติดต่อ</h3>
+              <p>
+                อีเมล:
+                <a
+                  class="link-dark"
+                  data-contact
+                  href="mailto:donutbitestudio@gmail.com"
+                  >donutbitestudio@gmail.com</a
+                >
+                โปรดแจ้งรุ่นอุปกรณ์ เวอร์ชันระบบปฏิบัติการ
+                และคำอธิบายปัญหาโดยย่อ โดยปกติเราจะตอบกลับภายในไม่กี่วันทำการ
+              </p>
+            </section>
+            <footer
+              class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"
+            >
+              <a class="link-dark" href="policy.html?lang=th"
+                >นโยบายความเป็นส่วนตัว</a
+              >
+              · <a class="link-dark" href="#support-th">ฝ่ายช่วยเหลือ</a> · ©
+              donutbitestudio
+            </footer>
+          </article>
+        </main>
+        <aside class="col-12 col-lg-5">
+          <div class="border-0 bg-transparent p-0">
+            <img
+              class="img-fluid rounded-4"
+              width="72"
+              height="72"
+              src="icon.webp"
+              alt="White Hop"
+            />
+            <div class="d-flex gap-3 overflow-auto py-3">
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="160"
+                height="284"
+                src="screenshot-01_title.webp"
+                alt=""
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="160"
+                height="284"
+                src="screenshot-02_play.webp"
+                alt=""
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="160"
+                height="284"
+                src="screenshot-03_gameover.webp"
+                alt=""
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="160"
+                height="284"
+                src="screenshot-04_wardrobe.webp"
+                alt=""
+                loading="lazy"
+              />
+              <img
+                class="img-fluid flex-shrink-0 rounded-0"
+                width="160"
+                height="284"
+                src="screenshot-05_missions.webp"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </aside>
+      </div>
     </div>
-  </div>
-  <nav class="d-none" data-legacy-langs aria-label="Language">
-  <button data-lang="en">English</button>
-  <button data-lang="vi">Tiếng Việt</button>
-  <button data-lang="ja">日本語</button>
-  <button data-lang="ko">한국어</button>
-  <button data-lang="zh_CN">简体中文</button>
-  <button data-lang="zh_TW">繁體中文</button>
-  <button data-lang="fr">Français</button>
-  <button data-lang="de">Deutsch</button>
-  <button data-lang="th">ไทย</button>
-  </nav>
-</header>
-<div class="container py-4 py-md-5"><div class="row g-4 align-items-start">
-<main class="col-12 col-lg-7">
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5" id="en" lang="en">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">Sunny Pedestrian Hop Adventure</p>
-<p>Pull back like a slingshot, steer left or right and leap across the white stripes of a sunny crosswalk on the way to school. Land dead-center for Perfect bonuses and long combos — but miss a stripe and Mom will march you straight to class!</p>
-<ul>
-  <li>One-finger slingshot controls: pull down anywhere to aim, release to hop.</li>
-  <li>Perfect center landings, combo streaks and a best-score record to beat.</li>
-  <li>Six charming outfits — from Rainy Frog to Star Astronaut — bought with in-game coins or unlocked through missions.</li>
-  <li>Missions that reward skill: hop streaks, Perfect landings and combo goals.</li>
-  <li>Adjustable touch sensitivity, music volume, sound effects and landing screen shake.</li>
-  <li>Non-violent, all-ages gameplay that works offline.</li>
-  <li>Optional short ad for +25 bonus coins after a run.</li>
-  <li>Available in nine languages: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
-</ul>
-<p>No account, no login — just open the app and start hopping.</p>
-<h2 class="h5 fw-semibold mt-4">Download</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">Get it on Google Play</a> <a class="link-dark" data-store="apple" href="#">Download on the App Store</a></p>
-<p class="small text-secondary" data-coming-soon>Coming soon.</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-en">
-<h2 class="h5 fw-semibold" id="support-en">Support</h2>
-<p>Need help with White Hop? Check the answers below or contact us.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Where is my progress saved?</h3>
-<p class="mb-2">Your best score, coins, outfits, missions and settings are saved only on your device. There is no account or cloud sync, so uninstalling the app or clearing its data resets your progress.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">How do I change the language?</h3>
-<p class="mb-2">Open <b>Settings</b> on the main screen and tap a language under <b>Language</b>. The game uses your device language by default.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">The slingshot feels too strong or too weak.</h3>
-<p class="mb-2">Adjust <b>Touch Sensitivity</b> in <b>Settings</b>. Tap <b>Restore Defaults</b> to go back to the original values.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Can I play offline?</h3>
-<p class="mb-2">Yes. White Hop works without an internet connection; ads simply do not appear while you are offline.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">How do I change my ad privacy choices?</h3>
-<p class="mb-2">If you are in the EEA, the UK or Switzerland, open <b>Settings</b> and tap <b>Ad privacy options</b>. Watching rewarded ads is always optional.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Are there in-app purchases?</h3>
-<p class="mb-2">No. Coins are earned only by playing and cannot be bought with real money.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Contact</h3>
-<p>Email: <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>. Please include your device model, operating system version and a short description of the problem. We usually reply within a few business days.</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=en">Privacy Policy</a> · <a class="link-dark" href="#support-en">Support</a> · © donutbitestudio</footer>
-</article><article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="vi" lang="vi">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">Đường Phố Đi Bộ Vui Nhộn</p>
-<p>Kéo căng như ná cao su, lắc trái phải rồi bật nhảy qua từng vạch trắng trên con đường đi bộ đầy nắng trên đường tới trường. Đáp trúng chính giữa để nhận Hoàn hảo và nối dài chuỗi combo — nhưng hụt một vạch là Mẹ dắt thẳng tới trường liền!</p>
-<ul>
-  <li>Điều khiển ná cao su bằng một ngón tay: kéo xuống ở bất kỳ đâu để ngắm, thả tay để nhảy.</li>
-  <li>Đáp Hoàn hảo, chuỗi combo và kỷ lục điểm để phá.</li>
-  <li>Sáu bộ trang phục dễ thương — từ Áo Mưa Ếch Xanh tới Phi Hành Gia Nhí — mua bằng xu trong game hoặc mở khóa qua nhiệm vụ.</li>
-  <li>Nhiệm vụ thử thách kỹ năng: chuỗi nhảy, số lần đáp Hoàn hảo và mục tiêu combo.</li>
-  <li>Tùy chỉnh độ nhạy khi chạm, âm lượng nhạc nền, hiệu ứng và rung màn hình khi đáp.</li>
-  <li>Nội dung lành mạnh cho mọi lứa tuổi, không bạo lực, chơi được ngoại tuyến.</li>
-  <li>Xem quảng cáo ngắn tùy chọn để nhận thêm +25 xu sau mỗi lượt.</li>
-  <li>Hỗ trợ chín ngôn ngữ: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
-</ul>
-<p>Không cần tài khoản, không cần đăng nhập — mở app là nhảy liền.</p>
-<h2 class="h5 fw-semibold mt-4">Tải về</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">Tải trên Google Play</a> <a class="link-dark" data-store="apple" href="#">Tải trên App Store</a></p>
-<p class="small text-secondary" data-coming-soon>Sắp ra mắt.</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-vi">
-<h2 class="h5 fw-semibold" id="support-vi">Hỗ trợ</h2>
-<p>Cần giúp đỡ khi chơi White Hop? Xem các câu trả lời bên dưới hoặc liên hệ với chúng tôi.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Tiến trình chơi được lưu ở đâu?</h3>
-<p class="mb-2">Kỷ lục, xu, trang phục, nhiệm vụ và cài đặt chỉ được lưu trên thiết bị của bạn. Game không có tài khoản hay đồng bộ đám mây, nên gỡ ứng dụng hoặc xóa dữ liệu sẽ làm mất tiến trình.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Làm sao đổi ngôn ngữ?</h3>
-<p class="mb-2">Mở <b>Cài đặt</b> ở màn hình chính và chọn ngôn ngữ trong mục <b>Ngôn ngữ</b>. Mặc định game dùng ngôn ngữ của thiết bị.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Kéo ná quá mạnh hoặc quá yếu?</h3>
-<p class="mb-2">Chỉnh <b>Độ nhạy khi chạm</b> trong <b>Cài đặt</b>. Bấm <b>Khôi phục mặc định</b> để trở về giá trị ban đầu.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Có chơi ngoại tuyến được không?</h3>
-<p class="mb-2">Được. White Hop chơi được khi không có mạng; khi đó quảng cáo sẽ không hiển thị.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Làm sao thay đổi lựa chọn quyền riêng tư quảng cáo?</h3>
-<p class="mb-2">Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, mở <b>Cài đặt</b> và bấm <b>Tùy chọn quảng cáo</b>. Xem quảng cáo có thưởng luôn là tùy chọn.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Game có mua hàng trong ứng dụng không?</h3>
-<p class="mb-2">Không. Xu chỉ kiếm được khi chơi và không thể mua bằng tiền thật.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Liên hệ</h3>
-<p>Email: <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>. Vui lòng ghi kèm dòng máy, phiên bản hệ điều hành và mô tả ngắn về lỗi. Chúng tôi thường phản hồi trong vài ngày làm việc.</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=vi">Chính sách bảo mật</a> · <a class="link-dark" href="#support-vi">Hỗ trợ</a> · © donutbitestudio</footer>
-</article><article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="ja" lang="ja">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">わくわく歩行者天国ジャンプ</p>
-<p>パチンコのように引っ張って左右に狙いを定め、通学路の日当たりのよい横断歩道の白線をぴょんぴょん飛び越えよう。ど真ん中に着地すればパーフェクトボーナスとコンボ！でも白線を外すと、ママにそのまま学校へ連れて行かれちゃう！</p>
-<ul>
-  <li>指一本のパチンコ操作：画面のどこでも下に引いて狙い、離してジャンプ。</li>
-  <li>パーフェクト着地、コンボ連続、自己ベスト更新に挑戦。</li>
-  <li>「カエルレインコート」から「ちび宇宙飛行士」まで、ゲーム内コインやミッションで手に入る6種類の衣装。</li>
-  <li>連続ジャンプ、パーフェクト着地、コンボ目標など腕前を試すミッション。</li>
-  <li>タッチ感度、BGM・効果音の音量、着地時の画面振動を調整可能。</li>
-  <li>暴力表現なしの全年齢向け。オフラインでも遊べます。</li>
-  <li>プレイ後に任意の短い広告を見るとボーナス+25コイン。</li>
-  <li>9言語対応：English、Tiếng Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。</li>
-</ul>
-<p>アカウント登録もログインも不要。アプリを開いてすぐにジャンプ！</p>
-<h2 class="h5 fw-semibold mt-4">ダウンロード</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">Google Play で手に入れよう</a> <a class="link-dark" data-store="apple" href="#">App Store からダウンロード</a></p>
-<p class="small text-secondary" data-coming-soon>近日公開。</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-ja">
-<h2 class="h5 fw-semibold" id="support-ja">サポート</h2>
-<p>White Hop でお困りですか？下のよくある質問をご覧いただくか、お問い合わせください。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">進行状況はどこに保存されますか？</h3>
-<p class="mb-2">ベストスコア、コイン、衣装、ミッション、設定はお使いの端末にのみ保存されます。アカウントやクラウド同期はないため、アプリを削除したりデータを消去したりすると進行状況はリセットされます。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">言語を変更するには？</h3>
-<p class="mb-2">メイン画面の<b>せってい</b>を開き、<b>言語</b>から選んでください。初期状態では端末の言語が使われます。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">パチンコが強すぎる・弱すぎる。</h3>
-<p class="mb-2"><b>せってい</b>の<b>タッチ感度</b>で調整できます。<b>初期設定に戻す</b>で元の値に戻ります。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">オフラインで遊べますか？</h3>
-<p class="mb-2">はい。インターネットに接続していなくても遊べます。オフライン中は広告が表示されません。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">広告のプライバシー設定を変更するには？</h3>
-<p class="mb-2">欧州経済領域・英国・スイスにお住まいの場合は、<b>せってい</b>の<b>広告のプライバシー設定</b>から変更できます。リワード広告の視聴は常に任意です。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">アプリ内課金はありますか？</h3>
-<p class="mb-2">ありません。コインはプレイでのみ獲得でき、実際のお金で購入することはできません。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">お問い合わせ</h3>
-<p>メール：<a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>。端末の機種、OSのバージョン、問題の簡単な説明を添えてください。通常、数営業日以内に返信します。</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=ja">プライバシーポリシー</a> · <a class="link-dark" href="#support-ja">サポート</a> · © donutbitestudio</footer>
-</article><article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="ko" lang="ko">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">햇살 가득 보행자 거리 점프</p>
-<p>새총처럼 당기고 좌우로 조준해 등굣길 햇살 가득한 횡단보도의 흰 줄을 폴짝폴짝 건너 보세요. 한가운데에 착지하면 퍼펙트 보너스와 콤보! 하지만 줄을 놓치면 엄마 손에 이끌려 바로 학교로 가게 돼요!</p>
-<ul>
-  <li>한 손가락 새총 조작: 화면 어디서나 아래로 당겨 조준하고 손을 떼면 점프.</li>
-  <li>퍼펙트 착지, 연속 콤보, 최고 기록 갱신에 도전.</li>
-  <li>'개구리 우비'부터 '꼬마 우주인'까지, 게임 코인이나 미션으로 얻는 6가지 의상.</li>
-  <li>연속 점프, 퍼펙트 착지, 콤보 목표 등 실력을 시험하는 미션.</li>
-  <li>터치 감도, 배경음악·효과음 볼륨, 착지 화면 흔들림 조절.</li>
-  <li>폭력 없는 전 연령 게임, 오프라인 플레이 지원.</li>
-  <li>판이 끝난 뒤 선택형 짧은 광고를 보면 보너스 +25 코인.</li>
-  <li>9개 언어 지원: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
-</ul>
-<p>계정도 로그인도 필요 없습니다. 앱을 열고 바로 점프하세요.</p>
-<h2 class="h5 fw-semibold mt-4">다운로드</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">Google Play에서 받기</a> <a class="link-dark" data-store="apple" href="#">App Store에서 다운로드</a></p>
-<p class="small text-secondary" data-coming-soon>곧 출시됩니다.</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-ko">
-<h2 class="h5 fw-semibold" id="support-ko">지원</h2>
-<p>White Hop 이용 중 도움이 필요하신가요? 아래 답변을 확인하거나 문의해 주세요.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">진행 상황은 어디에 저장되나요?</h3>
-<p class="mb-2">최고 기록, 코인, 의상, 미션, 설정은 기기에만 저장됩니다. 계정이나 클라우드 동기화가 없으므로 앱을 삭제하거나 데이터를 지우면 진행 상황이 초기화됩니다.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">언어는 어떻게 바꾸나요?</h3>
-<p class="mb-2">메인 화면에서 <b>설정</b>을 열고 <b>언어</b>에서 원하는 언어를 누르세요. 기본값은 기기 언어입니다.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">새총이 너무 세거나 약해요.</h3>
-<p class="mb-2"><b>설정</b>의 <b>터치 감도</b>를 조절하세요. <b>기본값 복원</b>을 누르면 처음 값으로 돌아갑니다.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">오프라인에서도 할 수 있나요?</h3>
-<p class="mb-2">네. 인터넷 연결 없이도 플레이할 수 있으며, 오프라인일 때는 광고가 표시되지 않습니다.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">광고 개인정보 설정은 어떻게 바꾸나요?</h3>
-<p class="mb-2">유럽경제지역, 영국 또는 스위스에 계신 경우 <b>설정</b>에서 <b>광고 개인정보 설정</b>을 누르세요. 보상형 광고 시청은 언제나 선택 사항입니다.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">인앱 결제가 있나요?</h3>
-<p class="mb-2">없습니다. 코인은 플레이로만 얻을 수 있으며 실제 돈으로 구매할 수 없습니다.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">문의</h3>
-<p>이메일: <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>. 기기 모델, OS 버전, 문제에 대한 간단한 설명을 함께 보내 주세요. 보통 영업일 기준 며칠 이내에 답변드립니다.</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=ko">개인정보 처리방침</a> · <a class="link-dark" href="#support-ko">지원</a> · © donutbitestudio</footer>
-</article><article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="zh_CN" lang="zh-Hans">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">阳光步行街趣味弹射</p>
-<p>像弹弓一样向后拉、左右瞄准，在上学路上阳光明媚的斑马线上跳过一道道白线。正中落地可获得完美加分和连击——但要是踩空，妈妈就会直接把你拉去学校！</p>
-<ul>
-  <li>单指弹弓操作：在屏幕任意位置向下拉来瞄准，松手即可起跳。</li>
-  <li>完美落地、连击和最高纪录等你挑战。</li>
-  <li>从“青蛙小雨衣”到“小小宇航员”，六套可爱服装可用游戏金币购买或通过任务解锁。</li>
-  <li>考验技巧的任务：连续跳跃、完美落地和连击目标。</li>
-  <li>可调节触控灵敏度、背景音乐和音效音量以及落地震屏效果。</li>
-  <li>无暴力、适合全年龄，支持离线游玩。</li>
-  <li>每局结束后可选择观看短广告获得 +25 金币奖励。</li>
-  <li>支持九种语言：English、Tiếng Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。</li>
-</ul>
-<p>无需账号、无需登录——打开应用即可开跳。</p>
-<h2 class="h5 fw-semibold mt-4">下载</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">前往 Google Play 下载</a> <a class="link-dark" data-store="apple" href="#">前往 App Store 下载</a></p>
-<p class="small text-secondary" data-coming-soon>即将推出。</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-zh_CN">
-<h2 class="h5 fw-semibold" id="support-zh_CN">支持</h2>
-<p>使用 White Hop 遇到问题？请查看下方解答或联系我们。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">游戏进度保存在哪里？</h3>
-<p class="mb-2">最高纪录、金币、服装、任务和设置仅保存在你的设备上。游戏没有账号或云同步，卸载应用或清除数据会重置进度。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">如何更改语言？</h3>
-<p class="mb-2">在主界面打开<b>设置</b>，在<b>语言选择</b>中点选语言。默认使用设备语言。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">弹弓力度太大或太小？</h3>
-<p class="mb-2">在<b>设置</b>中调节<b>触控灵敏度</b>。点击<b>恢复默认设置</b>可回到初始数值。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">可以离线玩吗？</h3>
-<p class="mb-2">可以。White Hop 无需联网即可游玩，离线时不会显示广告。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">如何更改广告隐私选项？</h3>
-<p class="mb-2">如果你位于欧洲经济区、英国或瑞士，请打开<b>设置</b>并点击<b>广告隐私选项</b>。观看激励广告始终是可选的。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">有应用内购买吗？</h3>
-<p class="mb-2">没有。金币只能通过游戏获得，无法用真实货币购买。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">联系我们</h3>
-<p>邮箱：<a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>。请附上设备型号、系统版本以及问题的简要描述。我们通常会在几个工作日内回复。</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=zh_CN">隐私政策</a> · <a class="link-dark" href="#support-zh_CN">支持</a> · © donutbitestudio</footer>
-</article><article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="zh_TW" lang="zh-Hant">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">陽光步行街趣味彈射</p>
-<p>像彈弓一樣往後拉、左右瞄準，在上學路上陽光燦爛的斑馬線上跳過一道道白線。正中落地可獲得完美加分與連擊——但要是踩空，媽媽就會直接把你拉去學校！</p>
-<ul>
-  <li>單指彈弓操作：在畫面任意位置往下拉來瞄準，放開即可起跳。</li>
-  <li>完美落地、連擊與最高紀錄等你挑戰。</li>
-  <li>從「青蛙小雨衣」到「小小太空人」，六套可愛服裝可用遊戲金幣購買或透過任務解鎖。</li>
-  <li>考驗技巧的任務：連續跳躍、完美落地與連擊目標。</li>
-  <li>可調整觸控靈敏度、背景音樂與音效音量，以及落地震動畫面效果。</li>
-  <li>無暴力、適合全年齡，支援離線遊玩。</li>
-  <li>每局結束後可選擇觀看短廣告獲得 +25 金幣獎勵。</li>
-  <li>支援九種語言：English、Tiếng Việt、日本語、한국어、简体中文、繁體中文、Français、Deutsch、ไทย。</li>
-</ul>
-<p>無需帳號、無需登入——打開 App 就能開跳。</p>
-<h2 class="h5 fw-semibold mt-4">下載</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">前往 Google Play 下載</a> <a class="link-dark" data-store="apple" href="#">前往 App Store 下載</a></p>
-<p class="small text-secondary" data-coming-soon>即將推出。</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-zh_TW">
-<h2 class="h5 fw-semibold" id="support-zh_TW">支援</h2>
-<p>使用 White Hop 遇到問題？請查看下方解答或與我們聯絡。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">遊戲進度儲存在哪裡？</h3>
-<p class="mb-2">最高紀錄、金幣、服裝、任務與設定僅儲存在你的裝置上。遊戲沒有帳號或雲端同步，解除安裝 App 或清除資料會重設進度。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">如何變更語言？</h3>
-<p class="mb-2">在主畫面開啟<b>設定</b>，在<b>語言選擇</b>中點選語言。預設使用裝置語言。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">彈弓力道太大或太小？</h3>
-<p class="mb-2">在<b>設定</b>中調整<b>觸控靈敏度</b>。點選<b>恢復預設值</b>可回到初始數值。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">可以離線玩嗎？</h3>
-<p class="mb-2">可以。White Hop 不需連網即可遊玩，離線時不會顯示廣告。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">如何變更廣告隱私選項？</h3>
-<p class="mb-2">如果你位於歐洲經濟區、英國或瑞士，請開啟<b>設定</b>並點選<b>廣告隱私選項</b>。觀看獎勵廣告一律為自願。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">有 App 內購買嗎？</h3>
-<p class="mb-2">沒有。金幣只能透過遊戲取得，無法用真實貨幣購買。</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">聯絡我們</h3>
-<p>電子郵件：<a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>。請附上裝置型號、系統版本以及問題的簡要說明。我們通常會在幾個工作天內回覆。</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=zh_TW">隱私權政策</a> · <a class="link-dark" href="#support-zh_TW">支援</a> · © donutbitestudio</footer>
-</article>
 
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="fr" lang="fr">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">L’aventure des passages piétons</p>
-<p>Tire comme avec un lance-pierre, vise à gauche ou à droite et saute de bande blanche en bande blanche sur le passage piéton ensoleillé qui mène à l’école. Atterris pile au centre pour des bonus Parfait et de longs combos — mais rate une bande et Maman t’emmène droit en classe !</p>
-<ul>
-  <li>Contrôle au lance-pierre d’un seul doigt : tire vers le bas n’importe où pour viser, relâche pour sauter.</li>
-  <li>Atterrissages parfaits au centre, combos et record personnel à battre.</li>
-  <li>Six tenues adorables — de la Grenouille de pluie au Petit astronaute — à acheter avec des pièces du jeu ou à débloquer par des missions.</li>
-  <li>Des missions qui récompensent l’adresse : séries de sauts, atterrissages parfaits et objectifs de combo.</li>
-  <li>Sensibilité tactile, volume de la musique et des effets, tremblement à l’atterrissage réglables.</li>
-  <li>Un jeu sans violence pour tous les âges, jouable hors ligne.</li>
-  <li>Une courte pub facultative pour +25 pièces bonus après une partie.</li>
-  <li>Disponible en neuf langues : English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
-</ul>
-<p>Pas de compte, pas de connexion — ouvre l’application et commence à sauter.</p>
-<h2 class="h5 fw-semibold mt-4">Télécharger</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">Disponible sur Google Play</a> <a class="link-dark" data-store="apple" href="#">Télécharger dans l’App Store</a></p>
-<p class="small text-secondary" data-coming-soon>Bientôt disponible.</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-fr">
-<h2 class="h5 fw-semibold" id="support-fr">Assistance</h2>
-<p>Besoin d’aide avec White Hop ? Consulte les réponses ci-dessous ou contacte-nous.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Où ma progression est-elle enregistrée ?</h3>
-<p class="mb-2">Ton meilleur score, tes pièces, tes tenues, tes missions et tes réglages sont enregistrés uniquement sur ton appareil. Il n’y a ni compte ni synchronisation en ligne : désinstaller l’application ou effacer ses données réinitialise ta progression.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Comment changer la langue ?</h3>
-<p class="mb-2">Ouvre <b>Réglages</b> sur l’écran principal et touche une langue sous <b>Langue</b>. Le jeu utilise par défaut la langue de ton appareil.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Le lance-pierre est trop fort ou trop faible.</h3>
-<p class="mb-2">Règle la <b>Sensibilité tactile</b> dans <b>Réglages</b>. Touche <b>Réglages par défaut</b> pour revenir aux valeurs d’origine.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Puis-je jouer hors ligne ?</h3>
-<p class="mb-2">Oui. White Hop fonctionne sans connexion Internet ; les pubs ne s’affichent simplement pas hors ligne.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Comment modifier mes choix de confidentialité publicitaire ?</h3>
-<p class="mb-2">Si tu te trouves dans l’EEE, au Royaume-Uni ou en Suisse, ouvre <b>Réglages</b> et touche <b>Confidentialité des pubs</b>. Regarder des pubs avec récompense est toujours facultatif.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Y a-t-il des achats intégrés ?</h3>
-<p class="mb-2">Non. Les pièces se gagnent uniquement en jouant et ne peuvent pas être achetées avec de l’argent réel.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Contact</h3>
-<p>E-mail : <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>. Indique le modèle de ton appareil, la version du système et une courte description du problème. Nous répondons généralement sous quelques jours ouvrés.</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=fr">Politique de confidentialité</a> · <a class="link-dark" href="#support-fr">Assistance</a> · © donutbitestudio</footer>
-</article>
+    <script>
+      // ==== Chỉ sửa ở đây ====
+      const GOOGLE_PLAY_URL =
+        "https://play.google.com/store/apps/details?id=com.donutbitestudio.whitehop";
+      const APP_STORE_URL = "";
+      const RELEASED = false;
+      const GOOGLE_PLAY_BADGE = "badge-google-play.png";
+      const APP_STORE_BADGE = "badge-app-store.svg";
+      const CONTACT_EMAIL = "donutbitestudio@gmail.com";
 
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="de" lang="de">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">Sonniges Zebrastreifen-Abenteuer</p>
-<p>Zieh wie bei einer Schleuder, ziel nach links oder rechts und hüpf über die weißen Streifen eines sonnigen Zebrastreifens auf dem Weg zur Schule. Lande genau in der Mitte für Perfekt-Boni und lange Combos – aber verpasst du einen Streifen, bringt dich Mama direkt in den Unterricht!</p>
-<ul>
-  <li>Schleuder-Steuerung mit einem Finger: irgendwo nach unten ziehen zum Zielen, loslassen zum Hüpfen.</li>
-  <li>Perfekte Landungen in der Mitte, Combo-Serien und ein Rekord, den es zu schlagen gilt.</li>
-  <li>Sechs niedliche Outfits – vom Regenfrosch bis zum Kleinen Astronauten – mit Spielmünzen kaufen oder durch Missionen freischalten.</li>
-  <li>Missionen, die Geschick belohnen: Sprungserien, perfekte Landungen und Combo-Ziele.</li>
-  <li>Einstellbare Touch-Empfindlichkeit, Musik- und Effektlautstärke sowie Bildschirmwackeln bei der Landung.</li>
-  <li>Gewaltfreies Spiel für alle Altersgruppen, auch offline spielbar.</li>
-  <li>Optionale kurze Werbung für +25 Bonusmünzen nach einer Runde.</li>
-  <li>In neun Sprachen verfügbar: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย.</li>
-</ul>
-<p>Kein Konto, keine Anmeldung – einfach die App öffnen und loshüpfen.</p>
-<h2 class="h5 fw-semibold mt-4">Download</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">Jetzt bei Google Play</a> <a class="link-dark" data-store="apple" href="#">Laden im App Store</a></p>
-<p class="small text-secondary" data-coming-soon>Demnächst verfügbar.</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-de">
-<h2 class="h5 fw-semibold" id="support-de">Support</h2>
-<p>Brauchst du Hilfe mit White Hop? Sieh dir die Antworten unten an oder kontaktiere uns.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Wo wird mein Fortschritt gespeichert?</h3>
-<p class="mb-2">Rekord, Münzen, Outfits, Missionen und Einstellungen werden nur auf deinem Gerät gespeichert. Es gibt weder Konto noch Cloud-Synchronisierung – wenn du die App deinstallierst oder ihre Daten löschst, wird dein Fortschritt zurückgesetzt.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Wie ändere ich die Sprache?</h3>
-<p class="mb-2">Öffne <b>Einstellungen</b> im Hauptbildschirm und tippe unter <b>Sprache</b> auf eine Sprache. Standardmäßig nutzt das Spiel die Sprache deines Geräts.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Die Schleuder ist zu stark oder zu schwach.</h3>
-<p class="mb-2">Passe die <b>Touch-Empfindlichkeit</b> in den <b>Einstellungen</b> an. Mit <b>Standard wiederherstellen</b> kehrst du zu den ursprünglichen Werten zurück.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Kann ich offline spielen?</h3>
-<p class="mb-2">Ja. White Hop funktioniert ohne Internetverbindung; offline wird einfach keine Werbung angezeigt.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Wie ändere ich meine Werbe-Datenschutzeinstellungen?</h3>
-<p class="mb-2">Wenn du dich im EWR, im Vereinigten Königreich oder in der Schweiz befindest, öffne <b>Einstellungen</b> und tippe auf <b>Werbe-Datenschutz</b>. Belohnte Werbung anzusehen ist immer freiwillig.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Gibt es In-App-Käufe?</h3>
-<p class="mb-2">Nein. Münzen gibt es nur durchs Spielen; sie können nicht mit echtem Geld gekauft werden.</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">Kontakt</h3>
-<p>E-Mail: <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>. Bitte gib dein Gerätemodell, die Betriebssystemversion und eine kurze Beschreibung des Problems an. Wir antworten in der Regel innerhalb weniger Werktage.</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=de">Datenschutzerklärung</a> · <a class="link-dark" href="#support-de">Support</a> · © donutbitestudio</footer>
-</article><article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 d-none" id="th" lang="th">
-<h1 class="display-6 fw-semibold mb-3">White Hop</h1>
-<p class="lead text-secondary mb-4">ผจญภัยถนนคนเดินแสนสนุก</p>
-<p>ดึงเหมือนหนังสติ๊ก เล็งซ้ายขวา แล้วกระโดดข้ามแถบขาวบนทางม้าลายแดดสดใสระหว่างทางไปโรงเรียน ลงกลางแถบพอดีเพื่อรับโบนัสเพอร์เฟกต์และคอมโบยาว ๆ แต่ถ้าพลาดแถบเมื่อไร คุณแม่จะจูงไปโรงเรียนทันที!</p>
-<ul>
-  <li>ควบคุมหนังสติ๊กด้วยนิ้วเดียว: ดึงลงตรงไหนก็ได้เพื่อเล็ง ปล่อยนิ้วเพื่อกระโดด</li>
-  <li>ลงเพอร์เฟกต์ ต่อคอมโบ และทำลายสถิติสูงสุดของตัวเอง</li>
-  <li>ชุดน่ารัก 6 แบบ ตั้งแต่ชุดกันฝนกบน้อยจนถึงนักบินอวกาศจิ๋ว ซื้อด้วยเหรียญในเกมหรือปลดล็อกจากภารกิจ</li>
-  <li>ภารกิจวัดฝีมือ: กระโดดต่อเนื่อง ลงเพอร์เฟกต์ และเป้าหมายคอมโบ</li>
-  <li>ปรับความไวการสัมผัส ระดับเสียงเพลงและเอฟเฟกต์ และการสั่นหน้าจอเมื่อลงพื้นได้</li>
-  <li>ไม่มีความรุนแรง เล่นได้ทุกวัย และเล่นออฟไลน์ได้</li>
-  <li>ดูโฆษณาสั้น ๆ (ไม่บังคับ) หลังจบรอบเพื่อรับโบนัส +25 เหรียญ</li>
-  <li>รองรับ 9 ภาษา: English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Français, Deutsch, ไทย</li>
-</ul>
-<p>ไม่ต้องมีบัญชี ไม่ต้องล็อกอิน เปิดแอปแล้วกระโดดได้เลย</p>
-<h2 class="h5 fw-semibold mt-4">ดาวน์โหลด</h2>
-<p class="d-flex flex-wrap gap-3 align-items-center mt-3"><a class="link-dark" data-store="google" href="#">ดาวน์โหลดบน Google Play</a> <a class="link-dark" data-store="apple" href="#">ดาวน์โหลดบน App Store</a></p>
-<p class="small text-secondary" data-coming-soon>เร็ว ๆ นี้</p>
-<section class="border-top border-secondary-subtle mt-4 pt-3" aria-labelledby="support-th">
-<h2 class="h5 fw-semibold" id="support-th">ฝ่ายช่วยเหลือ</h2>
-<p>ต้องการความช่วยเหลือเกี่ยวกับ White Hop? ดูคำตอบด้านล่างหรือติดต่อเรา</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">ความคืบหน้าในเกมถูกบันทึกไว้ที่ไหน?</h3>
-<p class="mb-2">สถิติสูงสุด เหรียญ ชุด ภารกิจ และการตั้งค่าจะถูกบันทึกไว้ในอุปกรณ์ของคุณเท่านั้น ไม่มีบัญชีหรือการซิงก์คลาวด์ การลบแอปหรือล้างข้อมูลจะทำให้ความคืบหน้าหายไป</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">เปลี่ยนภาษาได้อย่างไร?</h3>
-<p class="mb-2">เปิด <b>ตั้งค่า</b> ที่หน้าหลัก แล้วเลือกภาษาในหัวข้อ <b>ภาษา</b> ค่าเริ่มต้นจะใช้ภาษาของอุปกรณ์</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">หนังสติ๊กแรงหรือเบาเกินไป</h3>
-<p class="mb-2">ปรับ <b>ความไวการสัมผัส</b> ใน <b>ตั้งค่า</b> กด <b>คืนค่าเริ่มต้น</b> เพื่อกลับไปใช้ค่าเดิม</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">เล่นออฟไลน์ได้ไหม?</h3>
-<p class="mb-2">ได้ White Hop เล่นได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต และจะไม่แสดงโฆษณาขณะออฟไลน์</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">เปลี่ยนตัวเลือกความเป็นส่วนตัวของโฆษณาได้อย่างไร?</h3>
-<p class="mb-2">หากคุณอยู่ในเขตเศรษฐกิจยุโรป สหราชอาณาจักร หรือสวิตเซอร์แลนด์ ให้เปิด <b>ตั้งค่า</b> แล้วกด <b>ตัวเลือกความเป็นส่วนตัวของโฆษณา</b> การดูโฆษณาแบบมีรางวัลเป็นทางเลือกเสมอ</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">มีการซื้อในแอปไหม?</h3>
-<p class="mb-2">ไม่มี เหรียญได้จากการเล่นเท่านั้นและไม่สามารถซื้อด้วยเงินจริงได้</p>
-<h3 class="h6 fw-semibold mt-3 mb-1">ติดต่อ</h3>
-<p>อีเมล: <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a> โปรดแจ้งรุ่นอุปกรณ์ เวอร์ชันระบบปฏิบัติการ และคำอธิบายปัญหาโดยย่อ โดยปกติเราจะตอบกลับภายในไม่กี่วันทำการ</p>
-</section>
-<footer class="border-top border-secondary-subtle text-secondary small mt-4 pt-3"><a class="link-dark" href="policy.html?lang=th">นโยบายความเป็นส่วนตัว</a> · <a class="link-dark" href="#support-th">ฝ่ายช่วยเหลือ</a> · © donutbitestudio</footer>
-</article>
-</main>
-<aside class="col-12 col-lg-5"><div class="border-0 bg-transparent p-0">
-  <img class="img-fluid rounded-4" width="72" height="72" src="icon.webp" alt="White Hop">
-  <div class="d-flex gap-3 overflow-auto py-3">
-  <img class="img-fluid flex-shrink-0 rounded-0" width="160" height="284" src="screenshot-01_title.webp" alt="" loading="lazy">
-  <img class="img-fluid flex-shrink-0 rounded-0" width="160" height="284" src="screenshot-02_play.webp" alt="" loading="lazy">
-  <img class="img-fluid flex-shrink-0 rounded-0" width="160" height="284" src="screenshot-03_gameover.webp" alt="" loading="lazy">
-  <img class="img-fluid flex-shrink-0 rounded-0" width="160" height="284" src="screenshot-04_wardrobe.webp" alt="" loading="lazy">
-  <img class="img-fluid flex-shrink-0 rounded-0" width="160" height="284" src="screenshot-05_missions.webp" alt="" loading="lazy">
-  </div>
-</div></aside>
-</div></div>
-
-<script>
-  // ==== Chỉ sửa ở đây ====
-  const GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.donutbitestudio.whitehop";
-  const APP_STORE_URL = "";
-  const RELEASED = false;
-  const GOOGLE_PLAY_BADGE = "badge-google-play.png";
-  const APP_STORE_BADGE = "badge-app-store.svg";
-  const CONTACT_EMAIL = "donutbitestudio@gmail.com";
-
-  (function () {
-    function trim(src, done) {
-      const im = new Image();
-      im.onload = () => {
-        try {
-          const w = im.naturalWidth || 600, h = im.naturalHeight || 200;
-          const c = document.createElement("canvas"); c.width = w; c.height = h;
-          const g = c.getContext("2d"); g.drawImage(im, 0, 0, w, h);
-          const px = g.getImageData(0, 0, w, h).data;
-          let x0 = w, y0 = h, x1 = -1, y1 = -1;
-          for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-            if (px[(y * w + x) * 4 + 3] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+      (function () {
+        function trim(src, done) {
+          const im = new Image();
+          im.onload = () => {
+            try {
+              const w = im.naturalWidth || 600,
+                h = im.naturalHeight || 200;
+              const c = document.createElement("canvas");
+              c.width = w;
+              c.height = h;
+              const g = c.getContext("2d");
+              g.drawImage(im, 0, 0, w, h);
+              const px = g.getImageData(0, 0, w, h).data;
+              let x0 = w,
+                y0 = h,
+                x1 = -1,
+                y1 = -1;
+              for (let y = 0; y < h; y++)
+                for (let x = 0; x < w; x++) {
+                  if (px[(y * w + x) * 4 + 3] > 8) {
+                    if (x < x0) x0 = x;
+                    if (x > x1) x1 = x;
+                    if (y < y0) y0 = y;
+                    if (y > y1) y1 = y;
+                  }
+                }
+              if (x1 < 0) return done(src);
+              const o = document.createElement("canvas");
+              o.width = x1 - x0 + 1;
+              o.height = y1 - y0 + 1;
+              o.getContext("2d").drawImage(
+                c,
+                x0,
+                y0,
+                o.width,
+                o.height,
+                0,
+                0,
+                o.width,
+                o.height,
+              );
+              done(o.toDataURL("image/png"));
+            } catch (e) {
+              done(src);
+            }
+          };
+          im.onerror = () => done(null);
+          im.src = src;
+        }
+        function badge(a, url, img) {
+          if (url) {
+            a.href = url;
+            a.removeAttribute("aria-disabled");
+            a.style.pointerEvents = "";
+          } else {
+            a.removeAttribute("href");
+            a.setAttribute("aria-disabled", "true");
+            a.style.pointerEvents = "none";
           }
-          if (x1 < 0) return done(src);
-          const o = document.createElement("canvas"); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
-          o.getContext("2d").drawImage(c, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
-          done(o.toDataURL("image/png"));
-        } catch (e) { done(src); }
-      };
-      im.onerror = () => done(null);
-      im.src = src;
-    }
-    function badge(a, url, img) {
-      if (url) {
-        a.href = url;
-        a.removeAttribute("aria-disabled");
-        a.style.pointerEvents = "";
-      } else {
-        a.removeAttribute("href");
-        a.setAttribute("aria-disabled", "true");
-        a.style.pointerEvents = "none";
-      }
-      a.hidden = false;
-      if (!img) return;
-      const label = a.textContent;
-      const apply = (src) => {
-        if (!src) return;
-        const el = document.createElement("img");
-        el.alt = label; el.src = src; el.height = 48;
-        el.style.height = "48px"; el.style.width = "auto";
-        el.className = "rounded-0 d-block";
-        a.dataset.hasBadge = "true";
-        a.replaceChildren(el);
-      };
-      if (/\.svg($|\?)/i.test(img)) apply(img);
-      else trim(img, apply);
-    }
-    for (const a of document.querySelectorAll("a[data-store=google]")) badge(a, GOOGLE_PLAY_URL, GOOGLE_PLAY_BADGE);
-    for (const a of document.querySelectorAll("a[data-store=apple]")) badge(a, APP_STORE_URL, APP_STORE_BADGE);
-    for (const p of document.querySelectorAll("[data-coming-soon]")) p.hidden = RELEASED;
-    for (const a of document.querySelectorAll("[data-contact]")) { a.textContent = CONTACT_EMAIL; a.href = "mailto:" + CONTACT_EMAIL; }
+          a.hidden = false;
+          if (!img) return;
+          const label = a.textContent;
+          const apply = (src) => {
+            if (!src) return;
+            const el = document.createElement("img");
+            el.alt = label;
+            el.src = src;
+            el.height = 48;
+            el.style.height = "48px";
+            el.style.width = "auto";
+            el.className = "rounded-0 d-block";
+            a.dataset.hasBadge = "true";
+            a.replaceChildren(el);
+          };
+          if (/\.svg($|\?)/i.test(img)) apply(img);
+          else trim(img, apply);
+        }
+        for (const a of document.querySelectorAll("a[data-store=google]"))
+          badge(a, GOOGLE_PLAY_URL, GOOGLE_PLAY_BADGE);
+        for (const a of document.querySelectorAll("a[data-store=apple]"))
+          badge(a, APP_STORE_URL, APP_STORE_BADGE);
+        for (const p of document.querySelectorAll("[data-coming-soon]"))
+          p.hidden = RELEASED;
+        for (const a of document.querySelectorAll("[data-contact]")) {
+          a.textContent = CONTACT_EMAIL;
+          a.href = "mailto:" + CONTACT_EMAIL;
+        }
 
-    const LANGS = ["en", "vi", "ja", "ko", "zh_CN", "zh_TW", "fr", "de", "th"];
-    const HTML_LANG = { zh_CN: "zh-Hans", zh_TW: "zh-Hant" };
-    function normalize(code) {
-      if (!code) return "";
-      const c = code.replace("-", "_");
-      if (LANGS.includes(c)) return c;
-      const low = code.toLowerCase();
-      if (low.startsWith("zh")) return /hant|tw|hk|mo/.test(low) ? "zh_TW" : "zh_CN";
-      const base = low.split(/[-_]/)[0];
-      return LANGS.includes(base) ? base : "";
-    }
-    function show(id, push) {
-      for (const a of document.querySelectorAll("main article")) a.classList.toggle("d-none", a.id !== id);
-      for (const b of document.querySelectorAll("nav[data-legacy-langs] button")) b.setAttribute("aria-pressed", String(b.dataset.lang === id));
-      document.documentElement.lang = HTML_LANG[id] || id;
-      if (push) history.replaceState(null, "", "?lang=" + id);
-    }
-    for (const b of document.querySelectorAll("nav[data-legacy-langs] button")) {
-      b.addEventListener("click", () => { show(b.dataset.lang, true); window.scrollTo(0, 0); });
-    }
-    window.addEventListener("hashchange", () => { const n = normalize(location.hash.slice(1)); if (n) show(n, false); });
-    const q = new URLSearchParams(location.search).get("lang") || location.hash.slice(1);
-    show(normalize(q) || "en", false);
-  })();
-</script>
-<script src="../tools/assets/site-shell.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-</body>
+        const LANGS = [
+          "en",
+          "vi",
+          "ja",
+          "ko",
+          "zh_CN",
+          "zh_TW",
+          "fr",
+          "de",
+          "th",
+        ];
+        const HTML_LANG = { zh_CN: "zh-Hans", zh_TW: "zh-Hant" };
+        function normalize(code) {
+          if (!code) return "";
+          const c = code.replace("-", "_");
+          if (LANGS.includes(c)) return c;
+          const low = code.toLowerCase();
+          if (low.startsWith("zh"))
+            return /hant|tw|hk|mo/.test(low) ? "zh_TW" : "zh_CN";
+          const base = low.split(/[-_]/)[0];
+          return LANGS.includes(base) ? base : "";
+        }
+        function show(id, push) {
+          for (const a of document.querySelectorAll("main article"))
+            a.classList.toggle("d-none", a.id !== id);
+          for (const b of document.querySelectorAll(
+            "nav[data-legacy-langs] button",
+          ))
+            b.setAttribute("aria-pressed", String(b.dataset.lang === id));
+          document.documentElement.lang = HTML_LANG[id] || id;
+          if (push) history.replaceState(null, "", "?lang=" + id);
+        }
+        for (const b of document.querySelectorAll(
+          "nav[data-legacy-langs] button",
+        )) {
+          b.addEventListener("click", () => {
+            show(b.dataset.lang, true);
+            window.scrollTo(0, 0);
+          });
+        }
+        window.addEventListener("hashchange", () => {
+          const n = normalize(location.hash.slice(1));
+          if (n) show(n, false);
+        });
+        const q =
+          new URLSearchParams(location.search).get("lang") ||
+          location.hash.slice(1);
+        show(normalize(q) || "en", false);
+      })();
+    </script>
+    <script src="../tools/assets/site-shell.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>

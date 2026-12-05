@@ -1,454 +1,1192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Safety For You</title>
-<meta name="description" content="Privacy Policy for Safety For You, a free, nonprofit, open-source disaster information app for Japan by donutbitestudio.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-</head>
-<body class="bg-body-tertiary">
-<header class="navbar bg-body border-bottom border-secondary-subtle">
-  <div class="container d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-2 gap-md-4 py-3">
-    <a class="navbar-brand fw-semibold text-dark me-0 fs-5" href="../">donutbitestudio · Safety For You</a>
-    <div class="d-flex flex-wrap align-items-center gap-3">
-      <a class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold" href="../" data-site-link="home" data-site-href="../">Home</a>
-      <a class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold" href="../tools/" data-site-link="tools" data-site-href="../tools/">Tools</a>
-      <label class="visually-hidden" for="site-language">Language</label>
-      <select id="site-language" class="form-select form-select-sm w-auto rounded-0" aria-label="Language"><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh_CN">简体中文</option><option value="zh_TW">繁體中文</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="th">ไทย</option><option value="km">ខ្មែរ</option></select>
-    </div>
-  </div>
-  <nav class="d-none" data-legacy-langs aria-label="Language">
-    <button data-lang="en">English</button>
-    <button data-lang="vi">Tiếng Việt</button>
-    <button data-lang="ja">日本語</button>
-    <button data-lang="ko">한국어</button>
-    <button data-lang="zh_CN">简体中文</button>
-    <button data-lang="zh_TW">繁體中文</button>
-    <button data-lang="fr">Français</button>
-    <button data-lang="de">Deutsch</button>
-    <button data-lang="th">ไทย</button>
-    <button data-lang="km">ខ្មែរ</button>
-  </nav>
-</header>
-<main class="container py-4 py-md-5">
-
-<!-- ============================== ENGLISH ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9" id="en" lang="en">
-<h1 class="display-6 fw-semibold mb-3">Privacy Policy — Safety For You</h1>
-<p>Effective date: November 24, 2026</p>
-<p>Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS and Android) is a free, nonprofit, open-source app (MIT License) that shows disaster information for Japan. It is independent and is not affiliated with the Japan Meteorological Agency (JMA), any government body or any emergency service.</p>
-
-<h2 class="h5 fw-semibold mt-4">Summary</h2>
-<ul>
-  <li>The app has no accounts, no advertising, no analytics and no tracking.</li>
-  <li>The publisher does not sell or share personal data and does not build user profiles.</li>
-  <li>Location is used only while the app is open and only after you allow it.</li>
-  <li>Notifications are created locally on your device. No push token is registered.</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. Location</h2>
-<p>With your permission, the app reads your device location <b>only while it is open</b> (foreground) to show your position on hazard maps and distance to reported events, find nearby evacuation places, and determine whether a recent bulletin covers your location for an in-app alarm.</p>
-<p>The publisher does not receive or store your location. To work, the app sends requests to the following services, which can reveal your <b>approximate area</b>:</p>
-<ul>
-  <li><b>Geospatial Information Authority of Japan (GSI):</b> map tile numbers around your position (an area of tens of kilometers) to load designated evacuation places.</li>
-  <li><b>OpenStreetMap Japan tile server (Android):</b> tile numbers for the visible map area to display the map.</li>
-  <li><b>Apple Maps (iOS):</b> visible map area handled by Apple to display the map.</li>
-  <li><b>Device geocoding service (Apple on iOS, Google on Android):</b> your coordinates to display your city or region name.</li>
-</ul>
-<p>Each service processes requests under its own privacy policy. You can deny or withdraw location permission anytime in device settings; the app continues to work without showing your position, nearby shelters or location-based alarms.</p>
-
-<h2 class="h5 fw-semibold mt-4">2. Notifications and alarm</h2>
-<p>If you turn on “Alarm sound”, the app asks for notification permission and shows <b>local</b> notifications created on your device. No push token is created and no notification data is sent to a server. The alarm works only while the app is open.</p>
-
-<h2 class="h5 fw-semibold mt-4">3. Data stored on your device</h2>
-<p>The app stores your language, Light/Dark choice, alarm-sound setting and identifiers of bulletins that already triggered an alarm. This data stays on your device, is excluded from cloud backup, and is deleted when you uninstall the app.</p>
-
-<h2 class="h5 fw-semibold mt-4">4. Network requests</h2>
-<p>The app downloads public disaster information over HTTPS from P2PQuake (<code>api.p2pquake.net</code>), JMA (<code>www.jma.go.jp</code>) and GSI. When enabled by the publisher, the app may also call a JMA headline relay (Cloudflare Worker, which receives no personal data) and a Japanese-to-Romaji reading service (which receives Japanese text displayed in the app, such as bulletin titles, shelter names and your city or region name). Like any internet service, servers can see your IP address and basic request headers; the publisher does not use this to identify you.</p>
-
-<h2 class="h5 fw-semibold mt-4">5. Children</h2>
-<p>This is a general-audience safety app and does not knowingly collect personal information from children.</p>
-
-<h2 class="h5 fw-semibold mt-4">6. Your choices &amp; changes</h2>
-<p>You can allow or deny location and notification permissions in your device settings, and uninstall the app to delete all data stored on your device. Changes to this policy are published on this page with a new effective date.</p>
-
-<h2 class="h5 fw-semibold mt-4">7. Contact</h2>
-<p>Questions or requests: open an issue at <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> or email <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>.</p>
-<p><a class="link-dark" href="index.html#en">Back to Safety For You</a></p>
-<p>This policy is available in several languages. If a translation differs from the English version, the English version prevails.</p>
-</article>
-
-<!-- ============================== TIẾNG VIỆT ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="vi" lang="vi">
-<h1 class="display-6 fw-semibold mb-3">Chính sách bảo mật — Safety For You</h1>
-<p>Ngày hiệu lực: 24/11/2026</p>
-<p>Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS và Android) là ứng dụng miễn phí, phi lợi nhuận, mã nguồn mở (giấy phép MIT), hiển thị thông tin thiên tai tại Nhật Bản. Ứng dụng hoạt động độc lập và không liên kết với Cơ quan Khí tượng Nhật Bản (JMA), bất kỳ cơ quan nhà nước hay dịch vụ khẩn cấp nào.</p>
-
-<h2 class="h5 fw-semibold mt-4">Tóm tắt</h2>
-<ul>
-  <li>Ứng dụng không có tài khoản, quảng cáo, công cụ phân tích hay theo dõi.</li>
-  <li>Đơn vị phát hành không bán hoặc chia sẻ dữ liệu cá nhân và không lập hồ sơ người dùng.</li>
-  <li>Vị trí chỉ được sử dụng khi ứng dụng đang mở và sau khi người dùng cho phép.</li>
-  <li>Thông báo được tạo cục bộ trên thiết bị. Ứng dụng không đăng ký push token.</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. Vị trí</h2>
-<p>Khi được cho phép, ứng dụng đọc vị trí thiết bị <b>chỉ khi đang mở</b> (tiền cảnh) để hiển thị vị trí của bạn trên bản đồ thiên tai và khoảng cách tới sự kiện, tìm nơi sơ tán gần bạn, và xác định bản tin gần đây có bao phủ vị trí của bạn để kích hoạt báo động trong ứng dụng hay không.</p>
-<p>Đơn vị phát hành không nhận và không lưu trữ vị trí của bạn. Để hoạt động, ứng dụng gửi yêu cầu tới các dịch vụ sau, có thể cho biết <b>khu vực gần đúng</b> của bạn:</p>
-<ul>
-  <li><b>Cơ quan Thông tin Không gian Địa lý Nhật Bản (GSI):</b> số hiệu ô bản đồ quanh vị trí (phạm vi vài chục km) để tải danh sách nơi sơ tán được chỉ định.</li>
-  <li><b>Máy chủ ô bản đồ OpenStreetMap Japan (Android):</b> số hiệu ô bản đồ của vùng đang hiển thị.</li>
-  <li><b>Apple Maps (iOS):</b> vùng bản đồ đang hiển thị, do Apple xử lý.</li>
-  <li><b>Dịch vụ mã hóa địa lý của thiết bị (Apple trên iOS, Google trên Android):</b> tọa độ của bạn để hiển thị tên thành phố hoặc khu vực.</li>
-</ul>
-<p>Mỗi dịch vụ xử lý yêu cầu theo chính sách riêng của mình. Bạn có thể từ chối hoặc thu hồi quyền vị trí bất cứ lúc nào trong cài đặt thiết bị; ứng dụng vẫn hoạt động nhưng không hiển thị vị trí, điểm sơ tán gần đó hoặc báo động theo vị trí.</p>
-
-<h2 class="h5 fw-semibold mt-4">2. Thông báo và báo động</h2>
-<p>Khi bạn bật “Âm thanh báo động”, ứng dụng xin quyền thông báo và hiển thị <b>thông báo cục bộ</b> tạo trên thiết bị. Không tạo push token và không gửi dữ liệu thông báo lên máy chủ. Báo động chỉ hoạt động khi ứng dụng đang mở.</p>
-
-<h2 class="h5 fw-semibold mt-4">3. Dữ liệu lưu trên thiết bị</h2>
-<p>Ứng dụng lưu ngôn ngữ, lựa chọn giao diện sáng/tối, thiết lập âm thanh báo động và mã định danh các bản tin đã kích hoạt báo động. Dữ liệu này chỉ nằm trên thiết bị, không sao lưu lên đám mây và bị xóa khi gỡ ứng dụng.</p>
-
-<h2 class="h5 fw-semibold mt-4">4. Kết nối mạng</h2>
-<p>Ứng dụng tải thông tin thiên tai công khai qua HTTPS từ P2PQuake (<code>api.p2pquake.net</code>), JMA (<code>www.jma.go.jp</code>) và GSI. Nếu được bật, ứng dụng còn gọi dịch vụ chuyển tiếp tiêu đề bản tin JMA (Cloudflare Worker, không nhận dữ liệu cá nhân) và dịch vụ chuyển chữ Nhật sang Romaji (nhận chuỗi tiếng Nhật hiển thị trong ứng dụng như tiêu đề bản tin, tên nơi sơ tán và tên thành phố/khu vực của bạn). Như mọi dịch vụ Internet, mỗi máy chủ có thể thấy địa chỉ IP; đơn vị phát hành không dùng thông tin này để nhận dạng bạn.</p>
-
-<h2 class="h5 fw-semibold mt-4">5. Trẻ em</h2>
-<p>Đây là ứng dụng an toàn dành cho mọi đối tượng và không cố ý thu thập thông tin cá nhân của trẻ em.</p>
-
-<h2 class="h5 fw-semibold mt-4">6. Lựa chọn của bạn &amp; thay đổi chính sách</h2>
-<p>Bạn có thể bật hoặc tắt quyền vị trí và thông báo trong cài đặt thiết bị, và gỡ ứng dụng để xóa toàn bộ dữ liệu lưu trên máy. Mọi thay đổi của chính sách sẽ được công bố trên trang này kèm ngày hiệu lực mới.</p>
-
-<h2 class="h5 fw-semibold mt-4">7. Liên hệ</h2>
-<p>Câu hỏi hoặc yêu cầu: tạo issue tại <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> hoặc gửi email tới <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>.</p>
-<p><a class="link-dark" href="index.html#vi">Quay lại Safety For You</a></p>
-<p>Chính sách này có nhiều ngôn ngữ. Nếu bản dịch khác với bản tiếng Anh, bản tiếng Anh được ưu tiên áp dụng.</p>
-</article>
-
-<!-- ============================== 日本語 ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="ja" lang="ja">
-<h1 class="display-6 fw-semibold mb-3">プライバシーポリシー — Safety For You</h1>
-<p>施行日：2026年11月24日</p>
-<p>Safety For You（<code>com.donutbitestudio.safetyforyou</code>、iOS・Android）は、日本の防災情報を表示する無料・非営利のオープンソースアプリ（MIT ライセンス）です。独立したアプリであり、気象庁、行政機関、緊急サービスとは関係ありません。</p>
-
-<h2 class="h5 fw-semibold mt-4">概要</h2>
-<ul>
-  <li>アカウント、広告、アクセス解析、トラッキングはありません。</li>
-  <li>公開者は個人データを販売・共有せず、利用者のプロファイルを作成しません。</li>
-  <li>位置情報は、許可された場合に限り、アプリを開いている間だけ使用します。</li>
-  <li>通知は端末内で作成します。プッシュトークンは登録しません。</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. 位置情報</h2>
-<p>許可を得た場合に限り、アプリを<b>開いている間だけ</b>（フォアグラウンド）端末の位置を取得し、災害マップ上の現在地と事象までの距離表示、近くの避難場所の検索、および現在地が最新情報の対象かの判定（アプリ内警報）に使用します。</p>
-<p>公開者が位置情報を受け取ったり保存したりすることはありません。動作のため次のサービスへ通信を行い、その通信から<b>おおよその地域</b>が分かる場合があります。</p>
-<ul>
-  <li><b>国土地理院（GSI）：</b>現在地周辺の地図タイル番号（数十 km 程度）を送信し、指定緊急避難場所を取得します。</li>
-  <li><b>OpenStreetMap Japan タイルサーバー（Android）：</b>表示中の地図範囲のタイル番号を送信します。</li>
-  <li><b>Apple マップ（iOS）：</b>表示中の地図範囲を Apple が処理します。</li>
-  <li><b>端末のジオコーディング機能（iOS は Apple、Android は Google）：</b>市区町村名・地域名を表示するために座標を使用します。</li>
-</ul>
-<p>各サービスは独自のプライバシーポリシーに従って処理します。位置情報の許可は端末設定からいつでも変更できます。</p>
-
-<h2 class="h5 fw-semibold mt-4">2. 通知と警報</h2>
-<p>「警報音で知らせる」をオンにすると通知の許可を求め、端末内で作成する<b>ローカル通知</b>を表示します。プッシュトークンは作成せず、通知データをサーバーに送信しません。警報はアプリを開いている間だけ動作します。</p>
-
-<h2 class="h5 fw-semibold mt-4">3. 端末に保存されるデータ</h2>
-<p>言語、ライト・ダーク設定、警報音設定、警報表示済み情報の識別子を端末内にのみ保存します。クラウドバックアップの対象外であり、アプリを削除すると消去されます。</p>
-
-<h2 class="h5 fw-semibold mt-4">4. 通信</h2>
-<p>P2PQuake（<code>api.p2pquake.net</code>）、気象庁（<code>www.jma.go.jp</code>）、国土地理院から HTTPS で公開の防災情報を取得します。公開者が有効にした場合、気象庁見出し中継サービス（Cloudflare Worker、個人データなし）および日本語のローマ字読みサービス（見出し、避難場所名、現在地の市区町村名・地域名などを送信）も利用します。通常の通信と同様にサーバーは IP アドレスを参照できますが、公開者が個人特定に用いることはありません。</p>
-
-<h2 class="h5 fw-semibold mt-4">5. 子ども</h2>
-<p>本アプリは一般向けの防災アプリであり、子どもの個人情報を意図的に収集することはありません。</p>
-
-<h2 class="h5 fw-semibold mt-4">6. 利用者の選択と改定</h2>
-<p>位置情報と通知の許可は端末の設定で変更でき、アプリ削除により端末内データはすべて消去されます。本ポリシーの変更は新しい施行日とともに本ページで公開します。</p>
-
-<h2 class="h5 fw-semibold mt-4">7. お問い合わせ</h2>
-<p>ご質問・ご要望は <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> またはメール <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a> までご連絡ください。</p>
-<p><a class="link-dark" href="index.html#ja">Safety For You に戻る</a></p>
-<p>本ポリシーは複数言語で提供されています。翻訳と英語版に差異がある場合は英語版が優先されます。</p>
-</article>
-
-<!-- ============================== 한국어 ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="ko" lang="ko">
-<h1 class="display-6 fw-semibold mb-3">개인정보 처리방침 — Safety For You</h1>
-<p>시행일: 2026년 11월 24일</p>
-<p>Safety For You(<code>com.donutbitestudio.safetyforyou</code>, iOS 및 Android)는 일본의 재난 정보를 표시하는 무료·비영리 오픈 소스 앱(MIT 라이선스)입니다. 일본 기상청(JMA)이나 정부 기관과 무관한 독립 앱입니다.</p>
-
-<h2 class="h5 fw-semibold mt-4">요약</h2>
-<ul>
-  <li>계정, 광고, 분석 도구 및 추적이 없습니다.</li>
-  <li>발행자는 개인 데이터를 판매·공유하거나 사용자 프로필을 생성하지 않습니다.</li>
-  <li>위치 정보는 사용자가 허용한 경우 앱이 열려 있는 동안에만 사용됩니다.</li>
-  <li>알림은 기기 내에서 로컬로 생성되며 푸시 토큰을 등록하지 않습니다.</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. 위치 정보</h2>
-<p>사용자가 허용한 경우 앱이 <b>열려 있는 동안에만</b>(포그라운드) 기기 위치를 읽어 지도상 현재 위치 및 거리 표시, 가까운 대피소 검색, 현재 지역 경보 판정에 사용합니다. 발행자는 위치 정보를 수집·저장하지 않으며, 지도를 표시하기 위해 다음 서비스에 요청을 보내 대략적인 지역이 전달될 수 있습니다:</p>
-<ul>
-  <li><b>국토지리원(GSI):</b> 지정 대피소 조회를 위한 주변 지도 타일 번호.</li>
-  <li><b>OpenStreetMap Japan(Android):</b> 표시 중인 지도 영역의 타일 번호.</li>
-  <li><b>Apple 지도(iOS):</b> 표시 중인 지도 영역(Apple 처리).</li>
-  <li><b>기기 지오코딩(iOS Apple, Android Google):</b> 시·구·지역명 표시를 위한 좌표.</li>
-</ul>
-<p>위치 권한은 기기 설정에서 언제든 거부하거나 철회할 수 있습니다.</p>
-
-<h2 class="h5 fw-semibold mt-4">2. 알림 및 경보</h2>
-<p>“경보음”을 켜면 알림 권한을 요청해 기기에서 <b>로컬 알림</b>을 표시합니다. 푸시 토큰은 생성되지 않으며 알림 데이터는 서버로 전송되지 않습니다.</p>
-
-<h2 class="h5 fw-semibold mt-4">3. 기기에 저장되는 데이터</h2>
-<p>언어, 라이트/다크 테마, 경보음 설정 및 이미 경보를 표시한 공지 ID만 기기에 저장됩니다. 클라우드 백업에서 제외되며 앱을 삭제하면 제거됩니다.</p>
-
-<h2 class="h5 fw-semibold mt-4">4. 네트워크 요청</h2>
-<p>앱은 HTTPS로 P2PQuake, JMA, GSI의 공개 재난 정보를 불러옵니다. 발행자가 활성화한 경우 JMA 헤드라인 중계(개인정보 없음)와 일본어 로마자 변환 서비스(공지 제목, 대피소명, 시·지역명 전송)를 사용할 수 있습니다. 일반 인터넷 통신과 마찬가지로 서버는 IP 주소를 볼 수 있으나 발행자는 이를 사용자 식별에 사용하지 않습니다.</p>
-
-<h2 class="h5 fw-semibold mt-4">5. 아동 및 이용자 선택</h2>
-<p>일반 대중을 위한 안전 앱이며 아동의 개인정보를 고의로 수집하지 않습니다. 기기 설정에서 위치·알림 권한을 제어할 수 있으며 앱 제거로 모든 로컬 데이터를 삭제할 수 있습니다.</p>
-
-<h2 class="h5 fw-semibold mt-4">6. 변경 및 문의</h2>
-<p>변경 사항은 새 시행일과 함께 이 페이지에 게시됩니다. 문의: <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> 또는 <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>.</p>
-<p><a class="link-dark" href="index.html#ko">Safety For You로 돌아가기</a></p>
-<p>본 방침은 여러 언어로 제공되며 번역과 영문본이 다를 경우 영문본이 우선합니다.</p>
-</article>
-
-<!-- ============================== 简体中文 ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="zh_CN" lang="zh-Hans">
-<h1 class="display-6 fw-semibold mb-3">隐私政策 — Safety For You</h1>
-<p>生效日期：2026年11月24日</p>
-<p>Safety For You（<code>com.donutbitestudio.safetyforyou</code>，iOS 与 Android）是一款免费、非营利、开源（MIT 许可）的日本灾害信息应用。本应用独立运行，与日本气象厅（JMA）、任何政府机关或应急服务无关。</p>
-
-<h2 class="h5 fw-semibold mt-4">摘要</h2>
-<ul>
-  <li>本应用无账号、无广告、无分析统计、无追踪。</li>
-  <li>发布者不出售或共享个人数据，也不建立用户画像。</li>
-  <li>位置信息仅在您允许且应用处于打开状态时使用。</li>
-  <li>通知在您的设备本地生成，不注册推送令牌（push token）。</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. 位置信息</h2>
-<p>经您允许后，应用<b>仅在打开期间</b>（前台）读取您的位置，用于在灾害地图上标注位置和距离、查找附近避难场所以及判断近期通报是否覆盖您所在区域。发布者不接收或保存您的位置；为实现地图功能，请求会发送至以下服务，可能暴露您的<b>大致区域</b>：</p>
-<ul>
-  <li><b>日本国土地理院（GSI）：</b>您所在位置周边的地图瓦片编号，用于加载指定避难场所。</li>
-  <li><b>OpenStreetMap Japan 瓦片服务器（Android）：</b>当前可见地图区域的瓦片编号。</li>
-  <li><b>Apple 地图（iOS）：</b>当前可见地图区域，由 Apple 处理。</li>
-  <li><b>设备地理编码服务（iOS 为 Apple，Android 为 Google）：</b>您的坐标，用于显示城市或地区名称。</li>
-</ul>
-<p>您可随时在设备设置中拒绝或撤回位置权限。</p>
-
-<h2 class="h5 fw-semibold mt-4">2. 通知与警报</h2>
-<p>开启“警报声”后，应用会请求通知权限并在本地生成通知，不向服务器发送数据，仅在应用打开时生效。</p>
-
-<h2 class="h5 fw-semibold mt-4">3. 保存在设备上的数据</h2>
-<p>应用仅在本地保存语言、浅色/深色主题、警报声开关以及已触发警报的通报编号，不参与云端备份，卸载应用即全部删除。</p>
-
-<h2 class="h5 fw-semibold mt-4">4. 网络请求</h2>
-<p>应用通过 HTTPS 从 P2PQuake、JMA 与 GSI 获取公开灾害信息。如发布者启用，也可能调用 JMA 标题中继（不接收个人数据）与日语罗马音服务（接收应用展示的日语文本，包括您的城市/地区名）。服务器可按常规方式看到您的 IP 地址，但发布者不会用于识别个人身份。</p>
-
-<h2 class="h5 fw-semibold mt-4">5. 儿童、您的选择与政策更新</h2>
-<p>本应用面向大众且不会故意收集儿童个人信息。您可在系统设置管理权限，卸载应用即可删除本地数据。政策更新将随新日期公布在本页。</p>
-
-<h2 class="h5 fw-semibold mt-4">6. 联系方式</h2>
-<p>问题或请求：请在 <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> 提交 issue，或发邮件至 <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>。</p>
-<p><a class="link-dark" href="index.html#zh_CN">返回 Safety For You</a></p>
-<p>本政策提供多种语言版本。如译文与英文版存在差异，以英文版为准。</p>
-</article>
-
-<!-- ============================== 繁體中文 ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="zh_TW" lang="zh-Hant">
-<h1 class="display-6 fw-semibold mb-3">隱私權政策 — Safety For You</h1>
-<p>生效日期：2026年11月24日</p>
-<p>Safety For You（<code>com.donutbitestudio.safetyforyou</code>，iOS 與 Android）是一款免費、非營利、開源（MIT 授權）的日本災害資訊應用程式。本應用程式獨立運作，與日本氣象廳（JMA）、任何政府機構或緊急服務無關。</p>
-
-<h2 class="h5 fw-semibold mt-4">摘要</h2>
-<ul>
-  <li>本應用程式無帳號、無廣告、無分析統計、無追蹤。</li>
-  <li>發布者不販售或分享個人資料，也不建立使用者檔案。</li>
-  <li>位置資訊僅在您允許且應用程式開啟時使用。</li>
-  <li>通知於您的裝置本機建立，不註冊推播權杖（push token）。</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. 位置資訊</h2>
-<p>經您許可後，應用程式<b>僅於開啟期間</b>（前景）讀取您的位置，用於在災害地圖上顯示位置與距離、尋找附近避難場所及判斷近期通報是否涵蓋您所在區域。發布者不會接收或儲存您的位置；為提供地圖功能，請求會傳送至以下服務，可能透露您的<b>大略區域</b>：</p>
-<ul>
-  <li><b>日本國土地理院（GSI）：</b>您所在位置周邊的地圖圖磚編號，用於載入指定避難場所。</li>
-  <li><b>OpenStreetMap Japan 圖磚伺服器（Android）：</b>目前可見地圖區域的圖磚編號。</li>
-  <li><b>Apple 地圖（iOS）：</b>目前可見地圖區域，由 Apple 處理。</li>
-  <li><b>裝置地理編碼服務（iOS 為 Apple，Android 為 Google）：</b>您的座標，用於顯示城市或地區名稱。</li>
-</ul>
-<p>您隨時可在裝置設定中拒絕或撤回位置權限。</p>
-
-<h2 class="h5 fw-semibold mt-4">2. 通知與警報</h2>
-<p>開啟「警報聲」後，應用程式會請求通知權限並於本機建立通知，不傳送至伺服器，且僅於應用程式開啟時運作。</p>
-
-<h2 class="h5 fw-semibold mt-4">3. 儲存在裝置上的資料</h2>
-<p>應用程式僅於本機儲存語言、淺色/深色主題、警報聲設定及已觸發警報的通報識別碼，不參與雲端備份，解除安裝即全部刪除。</p>
-
-<h2 class="h5 fw-semibold mt-4">4. 網路請求</h2>
-<p>應用程式透過 HTTPS 從 P2PQuake、JMA 與 GSI 取得公開災害資訊。若發布者啟用，亦可能呼叫 JMA 標題中繼（不接收個人資料）與日語羅馬拼音服務（接收應用程式顯示的日語文字，包含您的城市/地區名）。伺服器可依一般網際網路運作方式看到您的 IP 位址，但發布者不會用以辨識您的身分。</p>
-
-<h2 class="h5 fw-semibold mt-4">5. 兒童、您的選擇與政策更新</h2>
-<p>本應用程式面向大眾，不會故意收集兒童個人資訊。您可在系統設定管理權限，解除安裝即可刪除本機資料。政策更新將連同新日期公告於本頁。</p>
-
-<h2 class="h5 fw-semibold mt-4">6. 聯絡我們</h2>
-<p>問題或請求：請至 <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> 建立 issue，或寄信至 <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>。</p>
-<p><a class="link-dark" href="index.html#zh_TW">返回 Safety For You</a></p>
-<p>本政策提供多種語言版本。如譯文與英文版有差異，以英文版為準。</p>
-</article>
-
-<!-- ============================== FRANÇAIS ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="fr" lang="fr">
-<h1 class="display-6 fw-semibold mb-3">Politique de confidentialité — Safety For You</h1>
-<p>Date d’entrée en vigueur : 24 novembre 2026</p>
-<p>Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS et Android) est une application gratuite, à but non lucratif et open source (licence MIT) affichant des informations sur les catastrophes au Japon. Elle est indépendante et n’est affiliée ni à la JMA ni à aucun organisme public.</p>
-
-<h2 class="h5 fw-semibold mt-4">Résumé</h2>
-<ul>
-  <li>Aucun compte, aucune publicité, aucune analyse et aucun suivi.</li>
-  <li>L’éditeur ne vend ni ne partage de données personnelles et ne crée aucun profil utilisateur.</li>
-  <li>La localisation est utilisée uniquement lorsque l’application est ouverte et avec votre accord.</li>
-  <li>Les notifications sont locales sur l’appareil ; aucun jeton push n’est enregistré.</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. Localisation</h2>
-<p>Avec votre autorisation, l’application lit votre position <b>uniquement lorsqu’elle est ouverte</b> pour afficher votre position sur la carte, trouver les lieux d’évacuation proches et déclencher une alarme locale si un bulletin concerne votre zone. L’éditeur ne reçoit pas votre position. Les requêtes envoyées à <b>GSI</b>, <b>OpenStreetMap Japan</b> (Android), <b>Apple Plans</b> (iOS) et au service de géocodage de l’appareil peuvent révéler votre zone approximative. Vous pouvez retirer cette autorisation à tout moment dans les réglages.</p>
-
-<h2 class="h5 fw-semibold mt-4">2. Notifications, stockage local et réseau</h2>
-<p>L’alarme utilise uniquement des notifications locales. Seuls la langue, le thème, l’état de l’alarme et les identifiants de bulletins déjà signalés sont conservés sur l’appareil (exclus de la sauvegarde cloud et supprimés à la désinstallation). L’application télécharge en HTTPS les flux publics de P2PQuake, JMA et GSI (ainsi que, s’ils sont activés, un relais de titres JMA et un service Romaji).</p>
-
-<h2 class="h5 fw-semibold mt-4">3. Enfants, vos choix et contact</h2>
-<p>L’application ne collecte pas sciemment de données d’enfants. Vous pouvez gérer les autorisations dans les réglages ou désinstaller l’application. Contact : <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> ou <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>.</p>
-<p><a class="link-dark" href="index.html#fr">Retour à Safety For You</a></p>
-<p>Cette politique est disponible en plusieurs langues. En cas de divergence, la version anglaise prévaut.</p>
-</article>
-
-<!-- ============================== DEUTSCH ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="de" lang="de">
-<h1 class="display-6 fw-semibold mb-3">Datenschutzerklärung — Safety For You</h1>
-<p>Gültig ab: 24. November 2026</p>
-<p>Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS und Android) ist eine kostenlose, gemeinnützige Open-Source-App (MIT-Lizenz) für Katastropheninformationen in Japan. Sie ist unabhängig und weder mit der JMA noch mit Behörden verbunden.</p>
-
-<h2 class="h5 fw-semibold mt-4">Kurzfassung</h2>
-<ul>
-  <li>Kein Konto, keine Werbung, keine Analysen und kein Tracking.</li>
-  <li>Der Herausgeber verkauft oder teilt keine personenbezogenen Daten und erstellt keine Profile.</li>
-  <li>Der Standort wird nur bei geöffneter App und nach deiner Zustimmung verwendet.</li>
-  <li>Benachrichtigungen werden lokal auf dem Gerät erzeugt; es wird kein Push-Token registriert.</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. Standort</h2>
-<p>Mit deiner Erlaubnis liest die App deinen Standort <b>nur während sie geöffnet ist</b>, um deine Position anzuzeigen, nahe Evakuierungsorte zu finden und bei Meldungen für deine Region einen Alarm auszulösen. Der Herausgeber speichert keinen Standort. Karten- und Ortsanfragen an <b>GSI</b>, <b>OpenStreetMap Japan</b> (Android), <b>Apple Maps</b> (iOS) und den Geräte-Geocoder können deine ungefähre Region erkennen lassen. Du kannst die Berechtigung jederzeit in den Systemeinstellungen widerrufen.</p>
-
-<h2 class="h5 fw-semibold mt-4">2. Benachrichtigungen, lokale Daten &amp; Netzwerk</h2>
-<p>Alarme nutzen ausschließlich lokale Benachrichtigungen. Nur Sprache, Design, Alarm-Einstellung und bereits gemeldete Bulletin-IDs werden lokal gespeichert (vom Cloud-Backup ausgeschlossen, bei Deinstallation gelöscht). Die App lädt öffentliche Daten über HTTPS von P2PQuake, JMA und GSI sowie optional einem JMA-Schlagzeilen-Relay und einem Romaji-Dienst.</p>
-
-<h2 class="h5 fw-semibold mt-4">3. Kinder, Einstellungen &amp; Kontakt</h2>
-<p>Die App erfasst wissentlich keine Daten von Kindern. Berechtigungen verwaltest du in den Geräteeinstellungen. Kontakt: <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> oder <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>.</p>
-<p><a class="link-dark" href="index.html#de">Zurück zu Safety For You</a></p>
-<p>Diese Erklärung ist in mehreren Sprachen verfügbar. Bei Abweichungen gilt die englische Fassung.</p>
-</article>
-
-<!-- ============================== ไทย ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="th" lang="th">
-<h1 class="display-6 fw-semibold mb-3">นโยบายความเป็นส่วนตัว — Safety For You</h1>
-<p>วันที่มีผลบังคับใช้: 24 พฤศจิกายน 2026</p>
-<p>Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS และ Android) เป็นแอปโอเพนซอร์สฟรีไม่แสวงหากำไร (MIT License) ที่แสดงข้อมูลภัยพิบัติในญี่ปุ่น โดยทำงานอิสระและไม่เกี่ยวข้องกับ JMA หรือหน่วยงานภาครัฐ</p>
-
-<h2 class="h5 fw-semibold mt-4">สรุป</h2>
-<ul>
-  <li>ไม่มีบัญชีผู้ใช้ ไม่มีโฆษณา ไม่มีเครื่องมือวิเคราะห์ และไม่มีการติดตาม</li>
-  <li>ผู้พัฒนาไม่ขายหรือแชร์ข้อมูลส่วนบุคคล และไม่สร้างโปรไฟล์ผู้ใช้</li>
-  <li>ตำแหน่งที่ตั้งจะใช้เฉพาะขณะที่เปิดแอปและเมื่อคุณอนุญาตเท่านั้น</li>
-  <li>การแจ้งเตือนสร้างขึ้นภายในเครื่อง ไม่มีการลงทะเบียน push token</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">1. ตำแหน่งที่ตั้ง</h2>
-<p>เมื่อคุณอนุญาต แอปจะอ่านตำแหน่ง<b>เฉพาะขณะที่เปิดแอปอยู่</b> เพื่อแสดงตำแหน่งบนแผนที่ ค้นหาจุดอพยพใกล้คุณ และตรวจสอบประกาศในพื้นที่ของคุณ ผู้พัฒนาไม่ได้รับหรือเก็บตำแหน่งของคุณ คำขอแผนที่และจุดอพยพไปยัง <b>GSI</b>, <b>OpenStreetMap Japan</b> (Android), <b>Apple Maps</b> (iOS) และบริการระบุชื่อเมืองของระบบอาจเผยพื้นที่โดยคร่าวของคุณ คุณสามารถปิดสิทธิ์ตำแหน่งได้ทุกเมื่อในการตั้งค่าอุปกรณ์</p>
-
-<h2 class="h5 fw-semibold mt-4">2. การแจ้งเตือน ข้อมูลในเครื่อง และเครือข่าย</h2>
-<p>เสียงเตือนใช้การแจ้งเตือนแบบโลคอลเท่านั้น แอปบันทึกเฉพาะภาษา ธีม การตั้งค่าเสียงเตือน และรหัสประกาศที่แจ้งเตือนแล้วไว้ในเครื่อง (ไม่สำรองขึ้นคลาวด์ และจะถูกลบเมื่อถอนการติดตั้ง) แอปดึงข้อมูลสาธารณะผ่าน HTTPS จาก P2PQuake, JMA และ GSI รวมถึงบริการส่งต่อหัวข้อข่าว JMA และบริการแปลงโรมาจิหากเปิดใช้งาน</p>
-
-<h2 class="h5 fw-semibold mt-4">3. เด็ก ตัวเลือกของคุณ และติดต่อเรา</h2>
-<p>แอปไม่เจตนาเก็บข้อมูลส่วนบุคคลของเด็ก คุณสามารถจัดการสิทธิ์ในเครื่องหรือถอนการติดตั้งได้ตลอดเวลา ติดต่อ: <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> หรืออีเมล <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a></p>
-<p><a class="link-dark" href="index.html#th">กลับไปที่ Safety For You</a></p>
-<p>นโยบายนี้มีหลายภาษา หากคำแปลแตกต่างจากฉบับภาษาอังกฤษ ให้ยึดฉบับภาษาอังกฤษเป็นหลัก</p>
-</article>
-
-<!-- ============================== ខ្មែរ ============================== -->
-<article class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none" id="km" lang="km">
-<h1 class="display-6 fw-semibold mb-3">គោលការណ៍ឯកជនភាព — Safety For You</h1>
-<p>កាលបរិច្ឆេទចូលជាធរមាន៖ ថ្ងៃទី 24 ខែវិច្ឆិកា ឆ្នាំ 2026</p>
-<p>Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS និង Android) ជាកម្មវិធីកូដចំហឥតគិតថ្លៃ មិនស្វែងរកប្រាក់ចំណេញ (MIT License) ដែលបង្ហាញព័ត៌មានគ្រោះមហន្តរាយនៅជប៉ុន និងមិនពាក់ព័ន្ធនឹង JMA ឬស្ថាប័នរដ្ឋឡើយ។</p>
-
-<h2 class="h5 fw-semibold mt-4">សេចក្ដីសង្ខេប</h2>
-<ul>
-  <li>គ្មានគណនី គ្មានពាណិជ្ជកម្ម គ្មានការវិភាគ និងគ្មានការតាមដាន។</li>
-  <li>អ្នកបោះពុម្ពផ្សាយមិនលក់ ឬចែករំលែកទិន្នន័យផ្ទាល់ខ្លួនទេ។</li>
-  <li>ទីតាំងត្រូវបានប្រើតែពេលកម្មវិធីកំពុងបើក និងពេលអ្នកអនុញ្ញាតប៉ុណ្ណោះ។</li>
-  <li>ការជូនដំណឹងត្រូវបានបង្កើតនៅលើឧបករណ៍ផ្ទាល់ មិនចុះឈ្មោះ push token ឡើយ។</li>
-</ul>
-
-<h2 class="h5 fw-semibold mt-4">១. ទីតាំង</h2>
-<p>ពេលអ្នកអនុញ្ញាត កម្មវិធីអានទីតាំង<b>តែពេលកំពុងបើក</b> ដើម្បីបង្ហាញទីតាំងលើផែនទី ស្វែងរកទីតាំងជម្លៀសនៅជិតអ្នក និងជូនដំណឹងក្នុងកម្មវិធី។ សំណើផែនទីទៅ <b>GSI</b>, <b>OpenStreetMap Japan</b> (Android), <b>Apple Maps</b> (iOS) និងសេវាទីតាំងរបស់ប្រព័ន្ធ អាចបង្ហាញតំបន់ប្រហាក់ប្រហែលរបស់អ្នក។ អ្នកអាចបិទការអនុញ្ញាតទីតាំងពេលណាក៏បានក្នុងការកំណត់ឧបករណ៍។</p>
-
-<h2 class="h5 fw-semibold mt-4">២. ការជូនដំណឹង ទិន្នន័យលើឧបករណ៍ និងបណ្តាញ</h2>
-<p>សំឡេងជូនដំណឹងប្រើតែការជូនដំណឹងក្នុងឧបករណ៍ប៉ុណ្ណោះ។ កម្មវិធីរក្សាទុកតែភាសា រចនាបថ ការកំណត់សំឡេង និងលេខសម្គាល់ការជូនដំណឹងលើឧបករណ៍ (មិនបម្រុងទុកលើពពក និងលុបចេញពេលលុបកម្មវិធី)។ កម្មវិធីទាញយកទិន្នន័យសាធារណៈតាម HTTPS ពី P2PQuake, JMA និង GSI ព្រមទាំងសេវាបំលែង Romaji ប្រសិនបើបើកប្រើ។</p>
-
-<h2 class="h5 fw-semibold mt-4">៣. កុមារ ជម្រើសរបស់អ្នក និងទំនាក់ទំនង</h2>
-<p>កម្មវិធីមិនប្រមូលព័ត៌មានផ្ទាល់ខ្លួនរបស់កុមារដោយចេតនាឡើយ។ ទំនាក់ទំនង៖ <a class="link-dark" href="https://github.com/donutbitestudio/safety-for-you/issues" rel="noopener">github.com/donutbitestudio/safety-for-you/issues</a> ឬអ៊ីមែល <a class="link-dark" data-contact href="mailto:donutbitestudio@gmail.com">donutbitestudio@gmail.com</a>។</p>
-<p><a class="link-dark" href="index.html#km">ត្រឡប់ទៅ Safety For You</a></p>
-<p>គោលការណ៍នេះមានជាច្រើនភាសា។ ប្រសិនបើការបកប្រែខុសពីកំណែភាសាអង់គ្លេស កំណែភាសាអង់គ្លេសត្រូវយកជាគោល។</p>
-</article>
-
-</main>
-
-<script>
-  // ==== Chỉ cần sửa 1 dòng này: email liên hệ hiện ở mục "Contact" của mọi ngôn ngữ ====
-  const CONTACT_EMAIL = "donutbitestudio@gmail.com";
-
-  (function () {
-    for (const a of document.querySelectorAll("[data-contact]")) {
-      a.textContent = CONTACT_EMAIL;
-      a.href = "mailto:" + CONTACT_EMAIL;
-    }
-    const LANGS = ["en", "vi", "ja", "ko", "zh_CN", "zh_TW", "fr", "de", "th", "km"];
-    const HTML_LANG = { zh_CN: "zh-Hans", zh_TW: "zh-Hant" };
-    const TITLES = {};
-    for (const id of LANGS) {
-      const h = document.querySelector("#" + id + " h1");
-      if (h) TITLES[id] = h.textContent;
-    }
-    function normalize(code) {
-      if (!code) return "";
-      const c = code.replace("-", "_");
-      if (LANGS.includes(c)) return c;
-      const low = code.toLowerCase();
-      if (low.startsWith("zh")) {
-        return /hant|tw|hk|mo/.test(low) ? "zh_TW" : "zh_CN";
-      }
-      const base = low.split(/[-_]/)[0];
-      return LANGS.includes(base) ? base : "";
-    }
-    function pick() {
-      const q = new URLSearchParams(location.search).get("lang") || location.hash.slice(1);
-      return normalize(q) || "en";
-    }
-    function show(id, push) {
-      for (const a of document.querySelectorAll("main article")) a.classList.toggle("d-none", a.id !== id);
-      for (const b of document.querySelectorAll("nav[data-legacy-langs] button")) b.setAttribute("aria-pressed", String(b.dataset.lang === id));
-      document.documentElement.lang = HTML_LANG[id] || id;
-      if (TITLES[id]) document.title = TITLES[id];
-      if (push) history.replaceState(null, "", "#" + id);
-    }
-    for (const b of document.querySelectorAll("nav[data-legacy-langs] button")) {
-      b.addEventListener("click", () => { show(b.dataset.lang, true); window.scrollTo(0, 0); });
-    }
-    window.addEventListener("hashchange", () => { const n = normalize(location.hash.slice(1)); if (n) show(n, false); });
-    show(pick(), false);
-  })();
-</script>
-<script src="../tools/assets/site-shell.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Safety For You</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Safety For You, a free, nonprofit, open-source disaster information app for Japan by donutbitestudio."
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-body-tertiary">
+    <header class="navbar bg-body border-bottom border-secondary-subtle">
+      <div
+        class="container d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-2 gap-md-4 py-3"
+      >
+        <a class="navbar-brand fw-semibold text-dark me-0 fs-5" href="../"
+          >Safety For You</a
+        >
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <a
+            class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold"
+            href="../"
+            data-site-link="home"
+            data-site-href="../"
+            >Home</a
+          >
+          <a
+            class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover small fw-semibold"
+            href="../tools/"
+            data-site-link="tools"
+            data-site-href="../tools/"
+            >Tools</a
+          >
+          <label class="visually-hidden" for="site-language">Language</label>
+          <select
+            id="site-language"
+            class="form-select form-select-sm w-auto rounded-0"
+            aria-label="Language"
+          >
+            <option value="en">English</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="zh_CN">简体中文</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="th">ไทย</option>
+            <option value="km">ខ្មែរ</option>
+          </select>
+        </div>
+      </div>
+      <nav class="d-none" data-legacy-langs aria-label="Language">
+        <button data-lang="en">English</button>
+        <button data-lang="vi">Tiếng Việt</button>
+        <button data-lang="ja">日本語</button>
+        <button data-lang="ko">한국어</button>
+        <button data-lang="zh_CN">简体中文</button>
+        <button data-lang="zh_TW">繁體中文</button>
+        <button data-lang="fr">Français</button>
+        <button data-lang="de">Deutsch</button>
+        <button data-lang="th">ไทย</button>
+        <button data-lang="km">ខ្មែរ</button>
+      </nav>
+    </header>
+    <main class="container py-4 py-md-5">
+      <!-- ============================== ENGLISH ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9"
+        id="en"
+        lang="en"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          Privacy Policy — Safety For You
+        </h1>
+        <p>Effective date: November 24, 2026</p>
+        <p>
+          Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS and
+          Android) is a free, nonprofit, open-source app (MIT License) that
+          shows disaster information for Japan. It is independent and is not
+          affiliated with the Japan Meteorological Agency (JMA), any government
+          body or any emergency service.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">Summary</h2>
+        <ul>
+          <li>
+            The app has no accounts, no advertising, no analytics and no
+            tracking.
+          </li>
+          <li>
+            The publisher does not sell or share personal data and does not
+            build user profiles.
+          </li>
+          <li>
+            Location is used only while the app is open and only after you allow
+            it.
+          </li>
+          <li>
+            Notifications are created locally on your device. No push token is
+            registered.
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. Location</h2>
+        <p>
+          With your permission, the app reads your device location
+          <b>only while it is open</b> (foreground) to show your position on
+          hazard maps and distance to reported events, find nearby evacuation
+          places, and determine whether a recent bulletin covers your location
+          for an in-app alarm.
+        </p>
+        <p>
+          The publisher does not receive or store your location. To work, the
+          app sends requests to the following services, which can reveal your
+          <b>approximate area</b>:
+        </p>
+        <ul>
+          <li>
+            <b>Geospatial Information Authority of Japan (GSI):</b> map tile
+            numbers around your position (an area of tens of kilometers) to load
+            designated evacuation places.
+          </li>
+          <li>
+            <b>OpenStreetMap Japan tile server (Android):</b> tile numbers for
+            the visible map area to display the map.
+          </li>
+          <li>
+            <b>Apple Maps (iOS):</b> visible map area handled by Apple to
+            display the map.
+          </li>
+          <li>
+            <b>Device geocoding service (Apple on iOS, Google on Android):</b>
+            your coordinates to display your city or region name.
+          </li>
+        </ul>
+        <p>
+          Each service processes requests under its own privacy policy. You can
+          deny or withdraw location permission anytime in device settings; the
+          app continues to work without showing your position, nearby shelters
+          or location-based alarms.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">2. Notifications and alarm</h2>
+        <p>
+          If you turn on “Alarm sound”, the app asks for notification permission
+          and shows <b>local</b> notifications created on your device. No push
+          token is created and no notification data is sent to a server. The
+          alarm works only while the app is open.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. Data stored on your device</h2>
+        <p>
+          The app stores your language, Light/Dark choice, alarm-sound setting
+          and identifiers of bulletins that already triggered an alarm. This
+          data stays on your device, is excluded from cloud backup, and is
+          deleted when you uninstall the app.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">4. Network requests</h2>
+        <p>
+          The app downloads public disaster information over HTTPS from P2PQuake
+          (<code>api.p2pquake.net</code>), JMA (<code>www.jma.go.jp</code>) and
+          GSI. When enabled by the publisher, the app may also call a JMA
+          headline relay (Cloudflare Worker, which receives no personal data)
+          and a Japanese-to-Romaji reading service (which receives Japanese text
+          displayed in the app, such as bulletin titles, shelter names and your
+          city or region name). Like any internet service, servers can see your
+          IP address and basic request headers; the publisher does not use this
+          to identify you.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">5. Children</h2>
+        <p>
+          This is a general-audience safety app and does not knowingly collect
+          personal information from children.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">6. Your choices &amp; changes</h2>
+        <p>
+          You can allow or deny location and notification permissions in your
+          device settings, and uninstall the app to delete all data stored on
+          your device. Changes to this policy are published on this page with a
+          new effective date.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">7. Contact</h2>
+        <p>
+          Questions or requests: open an issue at
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          or email
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >.
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#en">Back to Safety For You</a>
+        </p>
+        <p>
+          This policy is available in several languages. If a translation
+          differs from the English version, the English version prevails.
+        </p>
+      </article>
+
+      <!-- ============================== TIẾNG VIỆT ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="vi"
+        lang="vi"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          Chính sách bảo mật — Safety For You
+        </h1>
+        <p>Ngày hiệu lực: 24/11/2026</p>
+        <p>
+          Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS và
+          Android) là ứng dụng miễn phí, phi lợi nhuận, mã nguồn mở (giấy phép
+          MIT), hiển thị thông tin thiên tai tại Nhật Bản. Ứng dụng hoạt động
+          độc lập và không liên kết với Cơ quan Khí tượng Nhật Bản (JMA), bất kỳ
+          cơ quan nhà nước hay dịch vụ khẩn cấp nào.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">Tóm tắt</h2>
+        <ul>
+          <li>
+            Ứng dụng không có tài khoản, quảng cáo, công cụ phân tích hay theo
+            dõi.
+          </li>
+          <li>
+            Đơn vị phát hành không bán hoặc chia sẻ dữ liệu cá nhân và không lập
+            hồ sơ người dùng.
+          </li>
+          <li>
+            Vị trí chỉ được sử dụng khi ứng dụng đang mở và sau khi người dùng
+            cho phép.
+          </li>
+          <li>
+            Thông báo được tạo cục bộ trên thiết bị. Ứng dụng không đăng ký push
+            token.
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. Vị trí</h2>
+        <p>
+          Khi được cho phép, ứng dụng đọc vị trí thiết bị
+          <b>chỉ khi đang mở</b> (tiền cảnh) để hiển thị vị trí của bạn trên bản
+          đồ thiên tai và khoảng cách tới sự kiện, tìm nơi sơ tán gần bạn, và
+          xác định bản tin gần đây có bao phủ vị trí của bạn để kích hoạt báo
+          động trong ứng dụng hay không.
+        </p>
+        <p>
+          Đơn vị phát hành không nhận và không lưu trữ vị trí của bạn. Để hoạt
+          động, ứng dụng gửi yêu cầu tới các dịch vụ sau, có thể cho biết
+          <b>khu vực gần đúng</b> của bạn:
+        </p>
+        <ul>
+          <li>
+            <b>Cơ quan Thông tin Không gian Địa lý Nhật Bản (GSI):</b> số hiệu ô
+            bản đồ quanh vị trí (phạm vi vài chục km) để tải danh sách nơi sơ
+            tán được chỉ định.
+          </li>
+          <li>
+            <b>Máy chủ ô bản đồ OpenStreetMap Japan (Android):</b> số hiệu ô bản
+            đồ của vùng đang hiển thị.
+          </li>
+          <li>
+            <b>Apple Maps (iOS):</b> vùng bản đồ đang hiển thị, do Apple xử lý.
+          </li>
+          <li>
+            <b
+              >Dịch vụ mã hóa địa lý của thiết bị (Apple trên iOS, Google trên
+              Android):</b
+            >
+            tọa độ của bạn để hiển thị tên thành phố hoặc khu vực.
+          </li>
+        </ul>
+        <p>
+          Mỗi dịch vụ xử lý yêu cầu theo chính sách riêng của mình. Bạn có thể
+          từ chối hoặc thu hồi quyền vị trí bất cứ lúc nào trong cài đặt thiết
+          bị; ứng dụng vẫn hoạt động nhưng không hiển thị vị trí, điểm sơ tán
+          gần đó hoặc báo động theo vị trí.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">2. Thông báo và báo động</h2>
+        <p>
+          Khi bạn bật “Âm thanh báo động”, ứng dụng xin quyền thông báo và hiển
+          thị <b>thông báo cục bộ</b> tạo trên thiết bị. Không tạo push token và
+          không gửi dữ liệu thông báo lên máy chủ. Báo động chỉ hoạt động khi
+          ứng dụng đang mở.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. Dữ liệu lưu trên thiết bị</h2>
+        <p>
+          Ứng dụng lưu ngôn ngữ, lựa chọn giao diện sáng/tối, thiết lập âm thanh
+          báo động và mã định danh các bản tin đã kích hoạt báo động. Dữ liệu
+          này chỉ nằm trên thiết bị, không sao lưu lên đám mây và bị xóa khi gỡ
+          ứng dụng.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">4. Kết nối mạng</h2>
+        <p>
+          Ứng dụng tải thông tin thiên tai công khai qua HTTPS từ P2PQuake
+          (<code>api.p2pquake.net</code>), JMA (<code>www.jma.go.jp</code>) và
+          GSI. Nếu được bật, ứng dụng còn gọi dịch vụ chuyển tiếp tiêu đề bản
+          tin JMA (Cloudflare Worker, không nhận dữ liệu cá nhân) và dịch vụ
+          chuyển chữ Nhật sang Romaji (nhận chuỗi tiếng Nhật hiển thị trong ứng
+          dụng như tiêu đề bản tin, tên nơi sơ tán và tên thành phố/khu vực của
+          bạn). Như mọi dịch vụ Internet, mỗi máy chủ có thể thấy địa chỉ IP;
+          đơn vị phát hành không dùng thông tin này để nhận dạng bạn.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">5. Trẻ em</h2>
+        <p>
+          Đây là ứng dụng an toàn dành cho mọi đối tượng và không cố ý thu thập
+          thông tin cá nhân của trẻ em.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          6. Lựa chọn của bạn &amp; thay đổi chính sách
+        </h2>
+        <p>
+          Bạn có thể bật hoặc tắt quyền vị trí và thông báo trong cài đặt thiết
+          bị, và gỡ ứng dụng để xóa toàn bộ dữ liệu lưu trên máy. Mọi thay đổi
+          của chính sách sẽ được công bố trên trang này kèm ngày hiệu lực mới.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">7. Liên hệ</h2>
+        <p>
+          Câu hỏi hoặc yêu cầu: tạo issue tại
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          hoặc gửi email tới
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >.
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#vi">Quay lại Safety For You</a>
+        </p>
+        <p>
+          Chính sách này có nhiều ngôn ngữ. Nếu bản dịch khác với bản tiếng Anh,
+          bản tiếng Anh được ưu tiên áp dụng.
+        </p>
+      </article>
+
+      <!-- ============================== 日本語 ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="ja"
+        lang="ja"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          プライバシーポリシー — Safety For You
+        </h1>
+        <p>施行日：2026年11月24日</p>
+        <p>
+          Safety For
+          You（<code>com.donutbitestudio.safetyforyou</code>、iOS・Android）は、日本の防災情報を表示する無料・非営利のオープンソースアプリ（MIT
+          ライセンス）です。独立したアプリであり、気象庁、行政機関、緊急サービスとは関係ありません。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">概要</h2>
+        <ul>
+          <li>アカウント、広告、アクセス解析、トラッキングはありません。</li>
+          <li>
+            公開者は個人データを販売・共有せず、利用者のプロファイルを作成しません。
+          </li>
+          <li>
+            位置情報は、許可された場合に限り、アプリを開いている間だけ使用します。
+          </li>
+          <li>通知は端末内で作成します。プッシュトークンは登録しません。</li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. 位置情報</h2>
+        <p>
+          許可を得た場合に限り、アプリを<b>開いている間だけ</b>（フォアグラウンド）端末の位置を取得し、災害マップ上の現在地と事象までの距離表示、近くの避難場所の検索、および現在地が最新情報の対象かの判定（アプリ内警報）に使用します。
+        </p>
+        <p>
+          公開者が位置情報を受け取ったり保存したりすることはありません。動作のため次のサービスへ通信を行い、その通信から<b>おおよその地域</b>が分かる場合があります。
+        </p>
+        <ul>
+          <li>
+            <b>国土地理院（GSI）：</b>現在地周辺の地図タイル番号（数十 km
+            程度）を送信し、指定緊急避難場所を取得します。
+          </li>
+          <li>
+            <b>OpenStreetMap Japan タイルサーバー（Android）：</b
+            >表示中の地図範囲のタイル番号を送信します。
+          </li>
+          <li>
+            <b>Apple マップ（iOS）：</b>表示中の地図範囲を Apple が処理します。
+          </li>
+          <li>
+            <b
+              >端末のジオコーディング機能（iOS は Apple、Android は
+              Google）：</b
+            >市区町村名・地域名を表示するために座標を使用します。
+          </li>
+        </ul>
+        <p>
+          各サービスは独自のプライバシーポリシーに従って処理します。位置情報の許可は端末設定からいつでも変更できます。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">2. 通知と警報</h2>
+        <p>
+          「警報音で知らせる」をオンにすると通知の許可を求め、端末内で作成する<b>ローカル通知</b>を表示します。プッシュトークンは作成せず、通知データをサーバーに送信しません。警報はアプリを開いている間だけ動作します。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. 端末に保存されるデータ</h2>
+        <p>
+          言語、ライト・ダーク設定、警報音設定、警報表示済み情報の識別子を端末内にのみ保存します。クラウドバックアップの対象外であり、アプリを削除すると消去されます。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">4. 通信</h2>
+        <p>
+          P2PQuake（<code>api.p2pquake.net</code>）、気象庁（<code>www.jma.go.jp</code>）、国土地理院から
+          HTTPS
+          で公開の防災情報を取得します。公開者が有効にした場合、気象庁見出し中継サービス（Cloudflare
+          Worker、個人データなし）および日本語のローマ字読みサービス（見出し、避難場所名、現在地の市区町村名・地域名などを送信）も利用します。通常の通信と同様にサーバーは
+          IP
+          アドレスを参照できますが、公開者が個人特定に用いることはありません。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">5. 子ども</h2>
+        <p>
+          本アプリは一般向けの防災アプリであり、子どもの個人情報を意図的に収集することはありません。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">6. 利用者の選択と改定</h2>
+        <p>
+          位置情報と通知の許可は端末の設定で変更でき、アプリ削除により端末内データはすべて消去されます。本ポリシーの変更は新しい施行日とともに本ページで公開します。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">7. お問い合わせ</h2>
+        <p>
+          ご質問・ご要望は
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          またはメール
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >
+          までご連絡ください。
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#ja">Safety For You に戻る</a>
+        </p>
+        <p>
+          本ポリシーは複数言語で提供されています。翻訳と英語版に差異がある場合は英語版が優先されます。
+        </p>
+      </article>
+
+      <!-- ============================== 한국어 ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="ko"
+        lang="ko"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          개인정보 처리방침 — Safety For You
+        </h1>
+        <p>시행일: 2026년 11월 24일</p>
+        <p>
+          Safety For You(<code>com.donutbitestudio.safetyforyou</code>, iOS 및
+          Android)는 일본의 재난 정보를 표시하는 무료·비영리 오픈 소스 앱(MIT
+          라이선스)입니다. 일본 기상청(JMA)이나 정부 기관과 무관한 독립
+          앱입니다.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">요약</h2>
+        <ul>
+          <li>계정, 광고, 분석 도구 및 추적이 없습니다.</li>
+          <li>
+            발행자는 개인 데이터를 판매·공유하거나 사용자 프로필을 생성하지
+            않습니다.
+          </li>
+          <li>
+            위치 정보는 사용자가 허용한 경우 앱이 열려 있는 동안에만 사용됩니다.
+          </li>
+          <li>
+            알림은 기기 내에서 로컬로 생성되며 푸시 토큰을 등록하지 않습니다.
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. 위치 정보</h2>
+        <p>
+          사용자가 허용한 경우 앱이 <b>열려 있는 동안에만</b>(포그라운드) 기기
+          위치를 읽어 지도상 현재 위치 및 거리 표시, 가까운 대피소 검색, 현재
+          지역 경보 판정에 사용합니다. 발행자는 위치 정보를 수집·저장하지
+          않으며, 지도를 표시하기 위해 다음 서비스에 요청을 보내 대략적인 지역이
+          전달될 수 있습니다:
+        </p>
+        <ul>
+          <li>
+            <b>국토지리원(GSI):</b> 지정 대피소 조회를 위한 주변 지도 타일 번호.
+          </li>
+          <li>
+            <b>OpenStreetMap Japan(Android):</b> 표시 중인 지도 영역의 타일
+            번호.
+          </li>
+          <li><b>Apple 지도(iOS):</b> 표시 중인 지도 영역(Apple 처리).</li>
+          <li>
+            <b>기기 지오코딩(iOS Apple, Android Google):</b> 시·구·지역명 표시를
+            위한 좌표.
+          </li>
+        </ul>
+        <p>위치 권한은 기기 설정에서 언제든 거부하거나 철회할 수 있습니다.</p>
+
+        <h2 class="h5 fw-semibold mt-4">2. 알림 및 경보</h2>
+        <p>
+          “경보음”을 켜면 알림 권한을 요청해 기기에서 <b>로컬 알림</b>을
+          표시합니다. 푸시 토큰은 생성되지 않으며 알림 데이터는 서버로 전송되지
+          않습니다.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. 기기에 저장되는 데이터</h2>
+        <p>
+          언어, 라이트/다크 테마, 경보음 설정 및 이미 경보를 표시한 공지 ID만
+          기기에 저장됩니다. 클라우드 백업에서 제외되며 앱을 삭제하면
+          제거됩니다.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">4. 네트워크 요청</h2>
+        <p>
+          앱은 HTTPS로 P2PQuake, JMA, GSI의 공개 재난 정보를 불러옵니다.
+          발행자가 활성화한 경우 JMA 헤드라인 중계(개인정보 없음)와 일본어
+          로마자 변환 서비스(공지 제목, 대피소명, 시·지역명 전송)를 사용할 수
+          있습니다. 일반 인터넷 통신과 마찬가지로 서버는 IP 주소를 볼 수 있으나
+          발행자는 이를 사용자 식별에 사용하지 않습니다.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">5. 아동 및 이용자 선택</h2>
+        <p>
+          일반 대중을 위한 안전 앱이며 아동의 개인정보를 고의로 수집하지
+          않습니다. 기기 설정에서 위치·알림 권한을 제어할 수 있으며 앱 제거로
+          모든 로컬 데이터를 삭제할 수 있습니다.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">6. 변경 및 문의</h2>
+        <p>
+          변경 사항은 새 시행일과 함께 이 페이지에 게시됩니다. 문의:
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          또는
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >.
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#ko"
+            >Safety For You로 돌아가기</a
+          >
+        </p>
+        <p>
+          본 방침은 여러 언어로 제공되며 번역과 영문본이 다를 경우 영문본이
+          우선합니다.
+        </p>
+      </article>
+
+      <!-- ============================== 简体中文 ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="zh_CN"
+        lang="zh-Hans"
+      >
+        <h1 class="display-6 fw-semibold mb-3">隐私政策 — Safety For You</h1>
+        <p>生效日期：2026年11月24日</p>
+        <p>
+          Safety For You（<code>com.donutbitestudio.safetyforyou</code>，iOS 与
+          Android）是一款免费、非营利、开源（MIT
+          许可）的日本灾害信息应用。本应用独立运行，与日本气象厅（JMA）、任何政府机关或应急服务无关。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">摘要</h2>
+        <ul>
+          <li>本应用无账号、无广告、无分析统计、无追踪。</li>
+          <li>发布者不出售或共享个人数据，也不建立用户画像。</li>
+          <li>位置信息仅在您允许且应用处于打开状态时使用。</li>
+          <li>通知在您的设备本地生成，不注册推送令牌（push token）。</li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. 位置信息</h2>
+        <p>
+          经您允许后，应用<b>仅在打开期间</b>（前台）读取您的位置，用于在灾害地图上标注位置和距离、查找附近避难场所以及判断近期通报是否覆盖您所在区域。发布者不接收或保存您的位置；为实现地图功能，请求会发送至以下服务，可能暴露您的<b>大致区域</b>：
+        </p>
+        <ul>
+          <li>
+            <b>日本国土地理院（GSI）：</b
+            >您所在位置周边的地图瓦片编号，用于加载指定避难场所。
+          </li>
+          <li>
+            <b>OpenStreetMap Japan 瓦片服务器（Android）：</b
+            >当前可见地图区域的瓦片编号。
+          </li>
+          <li><b>Apple 地图（iOS）：</b>当前可见地图区域，由 Apple 处理。</li>
+          <li>
+            <b>设备地理编码服务（iOS 为 Apple，Android 为 Google）：</b
+            >您的坐标，用于显示城市或地区名称。
+          </li>
+        </ul>
+        <p>您可随时在设备设置中拒绝或撤回位置权限。</p>
+
+        <h2 class="h5 fw-semibold mt-4">2. 通知与警报</h2>
+        <p>
+          开启“警报声”后，应用会请求通知权限并在本地生成通知，不向服务器发送数据，仅在应用打开时生效。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. 保存在设备上的数据</h2>
+        <p>
+          应用仅在本地保存语言、浅色/深色主题、警报声开关以及已触发警报的通报编号，不参与云端备份，卸载应用即全部删除。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">4. 网络请求</h2>
+        <p>
+          应用通过 HTTPS 从 P2PQuake、JMA 与 GSI
+          获取公开灾害信息。如发布者启用，也可能调用 JMA
+          标题中继（不接收个人数据）与日语罗马音服务（接收应用展示的日语文本，包括您的城市/地区名）。服务器可按常规方式看到您的
+          IP 地址，但发布者不会用于识别个人身份。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">5. 儿童、您的选择与政策更新</h2>
+        <p>
+          本应用面向大众且不会故意收集儿童个人信息。您可在系统设置管理权限，卸载应用即可删除本地数据。政策更新将随新日期公布在本页。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">6. 联系方式</h2>
+        <p>
+          问题或请求：请在
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          提交 issue，或发邮件至
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >。
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#zh_CN">返回 Safety For You</a>
+        </p>
+        <p>本政策提供多种语言版本。如译文与英文版存在差异，以英文版为准。</p>
+      </article>
+
+      <!-- ============================== 繁體中文 ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="zh_TW"
+        lang="zh-Hant"
+      >
+        <h1 class="display-6 fw-semibold mb-3">隱私權政策 — Safety For You</h1>
+        <p>生效日期：2026年11月24日</p>
+        <p>
+          Safety For You（<code>com.donutbitestudio.safetyforyou</code>，iOS 與
+          Android）是一款免費、非營利、開源（MIT
+          授權）的日本災害資訊應用程式。本應用程式獨立運作，與日本氣象廳（JMA）、任何政府機構或緊急服務無關。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">摘要</h2>
+        <ul>
+          <li>本應用程式無帳號、無廣告、無分析統計、無追蹤。</li>
+          <li>發布者不販售或分享個人資料，也不建立使用者檔案。</li>
+          <li>位置資訊僅在您允許且應用程式開啟時使用。</li>
+          <li>通知於您的裝置本機建立，不註冊推播權杖（push token）。</li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. 位置資訊</h2>
+        <p>
+          經您許可後，應用程式<b>僅於開啟期間</b>（前景）讀取您的位置，用於在災害地圖上顯示位置與距離、尋找附近避難場所及判斷近期通報是否涵蓋您所在區域。發布者不會接收或儲存您的位置；為提供地圖功能，請求會傳送至以下服務，可能透露您的<b>大略區域</b>：
+        </p>
+        <ul>
+          <li>
+            <b>日本國土地理院（GSI）：</b
+            >您所在位置周邊的地圖圖磚編號，用於載入指定避難場所。
+          </li>
+          <li>
+            <b>OpenStreetMap Japan 圖磚伺服器（Android）：</b
+            >目前可見地圖區域的圖磚編號。
+          </li>
+          <li><b>Apple 地圖（iOS）：</b>目前可見地圖區域，由 Apple 處理。</li>
+          <li>
+            <b>裝置地理編碼服務（iOS 為 Apple，Android 為 Google）：</b
+            >您的座標，用於顯示城市或地區名稱。
+          </li>
+        </ul>
+        <p>您隨時可在裝置設定中拒絕或撤回位置權限。</p>
+
+        <h2 class="h5 fw-semibold mt-4">2. 通知與警報</h2>
+        <p>
+          開啟「警報聲」後，應用程式會請求通知權限並於本機建立通知，不傳送至伺服器，且僅於應用程式開啟時運作。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. 儲存在裝置上的資料</h2>
+        <p>
+          應用程式僅於本機儲存語言、淺色/深色主題、警報聲設定及已觸發警報的通報識別碼，不參與雲端備份，解除安裝即全部刪除。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">4. 網路請求</h2>
+        <p>
+          應用程式透過 HTTPS 從 P2PQuake、JMA 與 GSI
+          取得公開災害資訊。若發布者啟用，亦可能呼叫 JMA
+          標題中繼（不接收個人資料）與日語羅馬拼音服務（接收應用程式顯示的日語文字，包含您的城市/地區名）。伺服器可依一般網際網路運作方式看到您的
+          IP 位址，但發布者不會用以辨識您的身分。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">5. 兒童、您的選擇與政策更新</h2>
+        <p>
+          本應用程式面向大眾，不會故意收集兒童個人資訊。您可在系統設定管理權限，解除安裝即可刪除本機資料。政策更新將連同新日期公告於本頁。
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">6. 聯絡我們</h2>
+        <p>
+          問題或請求：請至
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          建立 issue，或寄信至
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >。
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#zh_TW">返回 Safety For You</a>
+        </p>
+        <p>本政策提供多種語言版本。如譯文與英文版有差異，以英文版為準。</p>
+      </article>
+
+      <!-- ============================== FRANÇAIS ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="fr"
+        lang="fr"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          Politique de confidentialité — Safety For You
+        </h1>
+        <p>Date d’entrée en vigueur : 24 novembre 2026</p>
+        <p>
+          Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS et
+          Android) est une application gratuite, à but non lucratif et open
+          source (licence MIT) affichant des informations sur les catastrophes
+          au Japon. Elle est indépendante et n’est affiliée ni à la JMA ni à
+          aucun organisme public.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">Résumé</h2>
+        <ul>
+          <li>
+            Aucun compte, aucune publicité, aucune analyse et aucun suivi.
+          </li>
+          <li>
+            L’éditeur ne vend ni ne partage de données personnelles et ne crée
+            aucun profil utilisateur.
+          </li>
+          <li>
+            La localisation est utilisée uniquement lorsque l’application est
+            ouverte et avec votre accord.
+          </li>
+          <li>
+            Les notifications sont locales sur l’appareil ; aucun jeton push
+            n’est enregistré.
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. Localisation</h2>
+        <p>
+          Avec votre autorisation, l’application lit votre position
+          <b>uniquement lorsqu’elle est ouverte</b> pour afficher votre position
+          sur la carte, trouver les lieux d’évacuation proches et déclencher une
+          alarme locale si un bulletin concerne votre zone. L’éditeur ne reçoit
+          pas votre position. Les requêtes envoyées à <b>GSI</b>,
+          <b>OpenStreetMap Japan</b> (Android), <b>Apple Plans</b> (iOS) et au
+          service de géocodage de l’appareil peuvent révéler votre zone
+          approximative. Vous pouvez retirer cette autorisation à tout moment
+          dans les réglages.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          2. Notifications, stockage local et réseau
+        </h2>
+        <p>
+          L’alarme utilise uniquement des notifications locales. Seuls la
+          langue, le thème, l’état de l’alarme et les identifiants de bulletins
+          déjà signalés sont conservés sur l’appareil (exclus de la sauvegarde
+          cloud et supprimés à la désinstallation). L’application télécharge en
+          HTTPS les flux publics de P2PQuake, JMA et GSI (ainsi que, s’ils sont
+          activés, un relais de titres JMA et un service Romaji).
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. Enfants, vos choix et contact</h2>
+        <p>
+          L’application ne collecte pas sciemment de données d’enfants. Vous
+          pouvez gérer les autorisations dans les réglages ou désinstaller
+          l’application. Contact :
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          ou
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >.
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#fr">Retour à Safety For You</a>
+        </p>
+        <p>
+          Cette politique est disponible en plusieurs langues. En cas de
+          divergence, la version anglaise prévaut.
+        </p>
+      </article>
+
+      <!-- ============================== DEUTSCH ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="de"
+        lang="de"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          Datenschutzerklärung — Safety For You
+        </h1>
+        <p>Gültig ab: 24. November 2026</p>
+        <p>
+          Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS und
+          Android) ist eine kostenlose, gemeinnützige Open-Source-App
+          (MIT-Lizenz) für Katastropheninformationen in Japan. Sie ist
+          unabhängig und weder mit der JMA noch mit Behörden verbunden.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">Kurzfassung</h2>
+        <ul>
+          <li>Kein Konto, keine Werbung, keine Analysen und kein Tracking.</li>
+          <li>
+            Der Herausgeber verkauft oder teilt keine personenbezogenen Daten
+            und erstellt keine Profile.
+          </li>
+          <li>
+            Der Standort wird nur bei geöffneter App und nach deiner Zustimmung
+            verwendet.
+          </li>
+          <li>
+            Benachrichtigungen werden lokal auf dem Gerät erzeugt; es wird kein
+            Push-Token registriert.
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. Standort</h2>
+        <p>
+          Mit deiner Erlaubnis liest die App deinen Standort
+          <b>nur während sie geöffnet ist</b>, um deine Position anzuzeigen,
+          nahe Evakuierungsorte zu finden und bei Meldungen für deine Region
+          einen Alarm auszulösen. Der Herausgeber speichert keinen Standort.
+          Karten- und Ortsanfragen an <b>GSI</b>,
+          <b>OpenStreetMap Japan</b> (Android), <b>Apple Maps</b> (iOS) und den
+          Geräte-Geocoder können deine ungefähre Region erkennen lassen. Du
+          kannst die Berechtigung jederzeit in den Systemeinstellungen
+          widerrufen.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          2. Benachrichtigungen, lokale Daten &amp; Netzwerk
+        </h2>
+        <p>
+          Alarme nutzen ausschließlich lokale Benachrichtigungen. Nur Sprache,
+          Design, Alarm-Einstellung und bereits gemeldete Bulletin-IDs werden
+          lokal gespeichert (vom Cloud-Backup ausgeschlossen, bei Deinstallation
+          gelöscht). Die App lädt öffentliche Daten über HTTPS von P2PQuake, JMA
+          und GSI sowie optional einem JMA-Schlagzeilen-Relay und einem
+          Romaji-Dienst.
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          3. Kinder, Einstellungen &amp; Kontakt
+        </h2>
+        <p>
+          Die App erfasst wissentlich keine Daten von Kindern. Berechtigungen
+          verwaltest du in den Geräteeinstellungen. Kontakt:
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          oder
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >.
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#de">Zurück zu Safety For You</a>
+        </p>
+        <p>
+          Diese Erklärung ist in mehreren Sprachen verfügbar. Bei Abweichungen
+          gilt die englische Fassung.
+        </p>
+      </article>
+
+      <!-- ============================== ไทย ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="th"
+        lang="th"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          นโยบายความเป็นส่วนตัว — Safety For You
+        </h1>
+        <p>วันที่มีผลบังคับใช้: 24 พฤศจิกายน 2026</p>
+        <p>
+          Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS และ
+          Android) เป็นแอปโอเพนซอร์สฟรีไม่แสวงหากำไร (MIT License)
+          ที่แสดงข้อมูลภัยพิบัติในญี่ปุ่น โดยทำงานอิสระและไม่เกี่ยวข้องกับ JMA
+          หรือหน่วยงานภาครัฐ
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">สรุป</h2>
+        <ul>
+          <li>
+            ไม่มีบัญชีผู้ใช้ ไม่มีโฆษณา ไม่มีเครื่องมือวิเคราะห์
+            และไม่มีการติดตาม
+          </li>
+          <li>
+            ผู้พัฒนาไม่ขายหรือแชร์ข้อมูลส่วนบุคคล และไม่สร้างโปรไฟล์ผู้ใช้
+          </li>
+          <li>
+            ตำแหน่งที่ตั้งจะใช้เฉพาะขณะที่เปิดแอปและเมื่อคุณอนุญาตเท่านั้น
+          </li>
+          <li>
+            การแจ้งเตือนสร้างขึ้นภายในเครื่อง ไม่มีการลงทะเบียน push token
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">1. ตำแหน่งที่ตั้ง</h2>
+        <p>
+          เมื่อคุณอนุญาต แอปจะอ่านตำแหน่ง<b>เฉพาะขณะที่เปิดแอปอยู่</b>
+          เพื่อแสดงตำแหน่งบนแผนที่ ค้นหาจุดอพยพใกล้คุณ
+          และตรวจสอบประกาศในพื้นที่ของคุณ ผู้พัฒนาไม่ได้รับหรือเก็บตำแหน่งของคุณ
+          คำขอแผนที่และจุดอพยพไปยัง <b>GSI</b>,
+          <b>OpenStreetMap Japan</b> (Android), <b>Apple Maps</b> (iOS)
+          และบริการระบุชื่อเมืองของระบบอาจเผยพื้นที่โดยคร่าวของคุณ
+          คุณสามารถปิดสิทธิ์ตำแหน่งได้ทุกเมื่อในการตั้งค่าอุปกรณ์
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          2. การแจ้งเตือน ข้อมูลในเครื่อง และเครือข่าย
+        </h2>
+        <p>
+          เสียงเตือนใช้การแจ้งเตือนแบบโลคอลเท่านั้น แอปบันทึกเฉพาะภาษา ธีม
+          การตั้งค่าเสียงเตือน และรหัสประกาศที่แจ้งเตือนแล้วไว้ในเครื่อง
+          (ไม่สำรองขึ้นคลาวด์ และจะถูกลบเมื่อถอนการติดตั้ง)
+          แอปดึงข้อมูลสาธารณะผ่าน HTTPS จาก P2PQuake, JMA และ GSI
+          รวมถึงบริการส่งต่อหัวข้อข่าว JMA และบริการแปลงโรมาจิหากเปิดใช้งาน
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">3. เด็ก ตัวเลือกของคุณ และติดต่อเรา</h2>
+        <p>
+          แอปไม่เจตนาเก็บข้อมูลส่วนบุคคลของเด็ก
+          คุณสามารถจัดการสิทธิ์ในเครื่องหรือถอนการติดตั้งได้ตลอดเวลา ติดต่อ:
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          หรืออีเมล
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#th">กลับไปที่ Safety For You</a>
+        </p>
+        <p>
+          นโยบายนี้มีหลายภาษา หากคำแปลแตกต่างจากฉบับภาษาอังกฤษ
+          ให้ยึดฉบับภาษาอังกฤษเป็นหลัก
+        </p>
+      </article>
+
+      <!-- ============================== ខ្មែរ ============================== -->
+      <article
+        class="bg-body border border-secondary-subtle rounded-0 p-4 p-md-5 mx-auto col-12 col-lg-10 col-xl-9 d-none"
+        id="km"
+        lang="km"
+      >
+        <h1 class="display-6 fw-semibold mb-3">
+          គោលការណ៍ឯកជនភាព — Safety For You
+        </h1>
+        <p>កាលបរិច្ឆេទចូលជាធរមាន៖ ថ្ងៃទី 24 ខែវិច្ឆិកា ឆ្នាំ 2026</p>
+        <p>
+          Safety For You (<code>com.donutbitestudio.safetyforyou</code>, iOS និង
+          Android) ជាកម្មវិធីកូដចំហឥតគិតថ្លៃ មិនស្វែងរកប្រាក់ចំណេញ (MIT License)
+          ដែលបង្ហាញព័ត៌មានគ្រោះមហន្តរាយនៅជប៉ុន និងមិនពាក់ព័ន្ធនឹង JMA
+          ឬស្ថាប័នរដ្ឋឡើយ។
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">សេចក្ដីសង្ខេប</h2>
+        <ul>
+          <li>គ្មានគណនី គ្មានពាណិជ្ជកម្ម គ្មានការវិភាគ និងគ្មានការតាមដាន។</li>
+          <li>អ្នកបោះពុម្ពផ្សាយមិនលក់ ឬចែករំលែកទិន្នន័យផ្ទាល់ខ្លួនទេ។</li>
+          <li>
+            ទីតាំងត្រូវបានប្រើតែពេលកម្មវិធីកំពុងបើក និងពេលអ្នកអនុញ្ញាតប៉ុណ្ណោះ។
+          </li>
+          <li>
+            ការជូនដំណឹងត្រូវបានបង្កើតនៅលើឧបករណ៍ផ្ទាល់ មិនចុះឈ្មោះ push token
+            ឡើយ។
+          </li>
+        </ul>
+
+        <h2 class="h5 fw-semibold mt-4">១. ទីតាំង</h2>
+        <p>
+          ពេលអ្នកអនុញ្ញាត កម្មវិធីអានទីតាំង<b>តែពេលកំពុងបើក</b>
+          ដើម្បីបង្ហាញទីតាំងលើផែនទី ស្វែងរកទីតាំងជម្លៀសនៅជិតអ្នក
+          និងជូនដំណឹងក្នុងកម្មវិធី។ សំណើផែនទីទៅ <b>GSI</b>,
+          <b>OpenStreetMap Japan</b> (Android), <b>Apple Maps</b> (iOS)
+          និងសេវាទីតាំងរបស់ប្រព័ន្ធ អាចបង្ហាញតំបន់ប្រហាក់ប្រហែលរបស់អ្នក។
+          អ្នកអាចបិទការអនុញ្ញាតទីតាំងពេលណាក៏បានក្នុងការកំណត់ឧបករណ៍។
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          ២. ការជូនដំណឹង ទិន្នន័យលើឧបករណ៍ និងបណ្តាញ
+        </h2>
+        <p>
+          សំឡេងជូនដំណឹងប្រើតែការជូនដំណឹងក្នុងឧបករណ៍ប៉ុណ្ណោះ។
+          កម្មវិធីរក្សាទុកតែភាសា រចនាបថ ការកំណត់សំឡេង
+          និងលេខសម្គាល់ការជូនដំណឹងលើឧបករណ៍ (មិនបម្រុងទុកលើពពក
+          និងលុបចេញពេលលុបកម្មវិធី)។ កម្មវិធីទាញយកទិន្នន័យសាធារណៈតាម HTTPS ពី
+          P2PQuake, JMA និង GSI ព្រមទាំងសេវាបំលែង Romaji ប្រសិនបើបើកប្រើ។
+        </p>
+
+        <h2 class="h5 fw-semibold mt-4">
+          ៣. កុមារ ជម្រើសរបស់អ្នក និងទំនាក់ទំនង
+        </h2>
+        <p>
+          កម្មវិធីមិនប្រមូលព័ត៌មានផ្ទាល់ខ្លួនរបស់កុមារដោយចេតនាឡើយ។ ទំនាក់ទំនង៖
+          <a
+            class="link-dark"
+            href="https://github.com/donutbitestudio/safety-for-you/issues"
+            rel="noopener"
+            >github.com/donutbitestudio/safety-for-you/issues</a
+          >
+          ឬអ៊ីមែល
+          <a
+            class="link-dark"
+            data-contact
+            href="mailto:donutbitestudio@gmail.com"
+            >donutbitestudio@gmail.com</a
+          >។
+        </p>
+        <p>
+          <a class="link-dark" href="index.html#km">ត្រឡប់ទៅ Safety For You</a>
+        </p>
+        <p>
+          គោលការណ៍នេះមានជាច្រើនភាសា។ ប្រសិនបើការបកប្រែខុសពីកំណែភាសាអង់គ្លេស
+          កំណែភាសាអង់គ្លេសត្រូវយកជាគោល។
+        </p>
+      </article>
+    </main>
+
+    <script>
+      // ==== Chỉ cần sửa 1 dòng này: email liên hệ hiện ở mục "Contact" của mọi ngôn ngữ ====
+      const CONTACT_EMAIL = "donutbitestudio@gmail.com";
+
+      (function () {
+        for (const a of document.querySelectorAll("[data-contact]")) {
+          a.textContent = CONTACT_EMAIL;
+          a.href = "mailto:" + CONTACT_EMAIL;
+        }
+        const LANGS = [
+          "en",
+          "vi",
+          "ja",
+          "ko",
+          "zh_CN",
+          "zh_TW",
+          "fr",
+          "de",
+          "th",
+          "km",
+        ];
+        const HTML_LANG = { zh_CN: "zh-Hans", zh_TW: "zh-Hant" };
+        const TITLES = {};
+        for (const id of LANGS) {
+          const h = document.querySelector("#" + id + " h1");
+          if (h) TITLES[id] = h.textContent;
+        }
+        function normalize(code) {
+          if (!code) return "";
+          const c = code.replace("-", "_");
+          if (LANGS.includes(c)) return c;
+          const low = code.toLowerCase();
+          if (low.startsWith("zh")) {
+            return /hant|tw|hk|mo/.test(low) ? "zh_TW" : "zh_CN";
+          }
+          const base = low.split(/[-_]/)[0];
+          return LANGS.includes(base) ? base : "";
+        }
+        function pick() {
+          const q =
+            new URLSearchParams(location.search).get("lang") ||
+            location.hash.slice(1);
+          return normalize(q) || "en";
+        }
+        function show(id, push) {
+          for (const a of document.querySelectorAll("main article"))
+            a.classList.toggle("d-none", a.id !== id);
+          for (const b of document.querySelectorAll(
+            "nav[data-legacy-langs] button",
+          ))
+            b.setAttribute("aria-pressed", String(b.dataset.lang === id));
+          document.documentElement.lang = HTML_LANG[id] || id;
+          if (TITLES[id]) document.title = TITLES[id];
+          if (push) history.replaceState(null, "", "#" + id);
+        }
+        for (const b of document.querySelectorAll(
+          "nav[data-legacy-langs] button",
+        )) {
+          b.addEventListener("click", () => {
+            show(b.dataset.lang, true);
+            window.scrollTo(0, 0);
+          });
+        }
+        window.addEventListener("hashchange", () => {
+          const n = normalize(location.hash.slice(1));
+          if (n) show(n, false);
+        });
+        show(pick(), false);
+      })();
+    </script>
+    <script src="../tools/assets/site-shell.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
